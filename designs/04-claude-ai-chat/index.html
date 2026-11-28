@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-highest":"#e6e2de","inverse-surface":"#32302e","tertiary-fixed-dim":"#cbc6be","on-secondary-fixed":"#002112","on-background":"#1c1b19","outline-variant":"#dbc1b9","background":"#fdf8f5","secondary-container":"#b8ebcc","tertiary":"#615e58","on-secondary-fixed-variant":"#204f38","secondary":"#39684f","inverse-on-surface":"#f5f0ec","on-secondary-container":"#3d6c53","on-primary":"#ffffff","tertiary-container":"#95918a","outline":"#88726c","on-primary-fixed-variant":"#7a2f15","on-secondary":"#ffffff","error":"#ba1a1a","on-primary-fixed":"#390b00","secondary-fixed":"#bbeecf","on-error-container":"#93000a","tertiary-fixed":"#e7e2da","on-tertiary-fixed-variant":"#494641","error-container":"#ffdad6","on-tertiary-fixed":"#1d1b17","secondary-fixed-dim":"#a0d2b3","surface-container-high":"#ece7e4","surface-bright":"#fdf8f5","surface-container-lowest":"#ffffff","surface-tint":"#99462a","inverse-primary":"#ffb59e","primary-container":"#d97757","primary":"#99462a","surface-variant":"#e6e2de","on-surface":"#1c1b19","surface-container":"#f2ede9","surface-dim":"#ded9d6","primary-fixed-dim":"#ffb59e","surface":"#fdf8f5","surface-container-low":"#f7f3ef","on-primary-container":"#541400","on-surface-variant":"#55433d","on-tertiary-container":"#2c2a25","on-error":"#ffffff","on-tertiary":"#ffffff","primary-fixed":"#ffdbd0"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"1.25rem","space-sm":"0.5rem","margin":"1rem","margin-desktop":"2.5rem","space-lg":"1.5rem","space-xs":"0.25rem","gutter-desktop":"2rem","space-md":"1rem","space-xl":"2.5rem"},"fontFamily":{"display-lg":["Newsreader"],"headline-lg":["Newsreader"],"headline-sm":["Newsreader"],"label-md":["Inter"],"headline-lg-mobile":["Newsreader"],"code-md":["JetBrains Mono"],"body-lg":["Newsreader"],"code-sm":["JetBrains Mono"],"body-sm":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Newsreader"],"headline-md":["Newsreader"]},"fontSize":{"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["19px",{"lineHeight":"30px","fontWeight":"400"}],"code-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 bg-surface/90 backdrop-blur-xl z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-gutter-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="Girish.ai Brand Spark Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB_7PLDa7Doti7RSBzJyJKcPQ2YOErzU_u2cgR_LGa2QVU7oDGMPCQySOMlH2YEKb_zfTGp8wWCxnywpxr4o_UOAasIJ2Ht8aCc7dSRj60cyT7aA1ehKzRVUw-RE7JohT-Pij5IWPYo9-S9GpbvG7_a4JmNodCRVVxrKQp3fNgxWZuliU2-v9Sxixq2tJQwDq0hiYTl1qDL16z2V6u-zgbQ5Ry_bV-SpQFARy7i-0bl8w"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Girish.ai</span><span class="font-label-md text-label-md px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-medium">Portfolio Assistant v3.4</span></div><span class="font-code-sm text-code-sm text-tertiary flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Artifact Engine • Claude 3.7 Sonnet inspired</span></div></div><div class="hidden xl:flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface-container-low shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span></span><span class="font-body-sm text-body-sm text-on-surface-variant font-medium">Inquiry #042:</span><span class="font-body-sm text-body-sm text-on-surface">Technical Background &amp; Artifacts Review</span><span class="font-code-sm text-code-sm text-secondary bg-secondary-fixed px-space-xs py-0.5 rounded-full font-medium ml-space-xs">Ready</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs"><button class="flex items-center gap-1 px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" type="button"><span class="material-symbols-outlined text-body-sm">share</span>Share Session</button><button class="flex items-center gap-1 px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" type="button"><span class="material-symbols-outlined text-body-sm">download</span>Export PDF Resume</button><button class="flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container font-code-sm text-code-sm text-tertiary hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-body-sm">keyboard</span>⌘K</button></div><div class="flex items-center gap-space-xs pl-space-sm"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container-highest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5IZLsEWkLlLmzOfmMA-tEnA2gx8Xugg54oK5iuLLY2jtB7yQZdaOY5JoDzEmGui0Zgz3msjIfHARbkxpaOQaNvNaGMEz56p99T0jeCcxOzv22xCnOVq4zTUNrL39Hd-Flrxux2iwAuxOUUBDkjWCqisgv7ShAzvjSsQO7oHK57sGlKorJfC38lm3YUb33ubchrbNrbeszny3GR8KOhOxCpc2_is-f1q2I3BfO7kL6rTbiw0m_dObble7XkSxhlQ"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-body-sm text-body-sm font-medium text-on-surface leading-tight">Girish Khanna</span><span class="font-code-sm text-code-sm text-tertiary leading-none">Principal Architect</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-72 bg-surface-container-low z-40 flex flex-col justify-between p-space-md overflow-y-auto"><div class="flex flex-col gap-space-md"><div class="px-space-xs py-1"><span class="font-code-sm text-code-sm text-tertiary uppercase tracking-wider">Portfolio Threads</span></div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.06)]"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-medium rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.06)]" data-path="overview-workspace" href="#"><span class="material-symbols-outlined text-body-md">chat_bubble</span>Overview Workspace</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="technical-case-studies" href="#"><span class="material-symbols-outlined text-body-md">auto_stories</span>Technical Case Studies</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="ai-systems-architecture" href="#"><span class="material-symbols-outlined text-body-md">account_tree</span>AI Systems Architecture</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="code-artifacts-sandbox" href="#"><span class="material-symbols-outlined text-body-md">code_blocks</span>Code Artifacts Sandbox</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="publications-essays" href="#"><span class="material-symbols-outlined text-body-md">article</span>Publications &amp; Essays</a></nav></div><div class="flex flex-col gap-space-xs pt-space-md bg-surface-container-low"><div class="p-space-sm rounded-lg bg-surface-container-high/60 flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-code-sm text-code-sm text-tertiary">Artifact Persistence</span><span class="font-code-sm text-code-sm text-secondary font-medium">Synced</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Context window primed with Girish's engineering records &amp; papers.</p></div></div></aside><div class="pl-72"><main class="relative pt-16 bg-surface min-h-screen w-full px-gutter-desktop py-space-xl"><div class="flex flex-col w-full">
+<!-- Top Level Dynamic Sub-Header with Session Meta & Quick Status -->
+<div class="flex items-center justify-between px-space-md py-space-xs mb-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-sm text-code-sm text-tertiary uppercase tracking-wider">Workspace Mode:</span>
+<span class="font-label-md text-label-md px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        Bespoke Claude 3.7 Dual Split-Pane Active
+      </span>
+<span class="hidden md:inline-block text-tertiary-container">•</span>
+<span class="hidden md:inline-block font-body-sm text-body-sm text-tertiary">Artifact: <strong class="text-on-surface font-medium">Portfolio_Overview.html</strong> (v2.1)</span>
+</div>
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm text-tertiary">
+<span class="material-symbols-outlined text-body-sm text-secondary">verified</span>
+<span>Verified Credentials &amp; GitHub Live Index</span>
+</div>
+</div>
+<!-- Dual Split-Pane Workspace Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT CONVERSATION RAIL (Center-Left Chat Column) -->
+<div class="xl:col-span-5 flex flex-col gap-space-md">
+<!-- Conversational Card Shell -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<!-- Conversation Thread Header -->
+<div class="flex items-center justify-between pb-space-sm mb-space-md bg-surface-container-high/40 px-space-sm py-2 rounded-lg">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-body-md">forum</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface font-semibold leading-tight">Recruiter / Hiring Lead Inquiry</span>
+<span class="font-code-sm text-code-sm text-tertiary">Thread #SF-2025-042 • Today at 10:14 AM</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-surface-container text-tertiary">Session ID: #a78f</span>
+</div>
+</div>
+<!-- Chat History Stream -->
+<div class="flex flex-col gap-space-lg">
+<!-- User Query Bubble (Rachel Hayes, Head of Talent) -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-md text-label-md font-semibold shrink-0">
+              RH
+            </div>
+<div class="flex flex-col gap-1 max-w-[90%]">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Rachel Hayes</span>
+<span class="font-code-sm text-code-sm text-tertiary">Head of Talent @ Frontier AI</span>
+</div>
+<div class="p-space-md rounded-xl rounded-tl-none bg-surface-container-lowest text-on-surface shadow-sm font-body-md text-body-md">
+                Tell me about Girish and his best work. What are his standout AI architectures, core competencies, and career highlights?
+              </div>
+</div>
+</div>
+<!-- AI Assistant Response (Girish.ai Assistant) -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0 p-1">
+<img alt="Girish.ai Brand Spark Logo" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB_7PLDa7Doti7RSBzJyJKcPQ2YOErzU_u2cgR_LGa2QVU7oDGMPCQySOMlH2YEKb_zfTGp8wWCxnywpxr4o_UOAasIJ2Ht8aCc7dSRj60cyT7aA1ehKzRVUw-RE7JohT-Pij5IWPYo9-S9GpbvG7_a4JmNodCRVVxrKQp3fNgxWZuliU2-v9Sxixq2tJQwDq0hiYTl1qDL16z2V6u-zgbQ5Ry_bV-SpQFARy7i-0bl8w"/>
+</div>
+<div class="flex flex-col gap-space-sm flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-sm text-body-sm font-semibold text-primary">Girish.ai</span>
+<span class="font-code-sm text-code-sm px-1.5 py-0.2 rounded bg-surface-container-high text-tertiary">Assistant</span>
+<span class="font-code-sm text-code-sm text-tertiary">• just now</span>
+</div>
+<!-- Claude-Style Tool-Use Badges & Process Pills -->
+<div class="flex flex-wrap items-center gap-1.5 py-1">
+<div class="flex items-center gap-1 px-2 py-1 rounded bg-surface-container font-code-sm text-code-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-body-sm text-primary">bolt</span>
+<span>Searched GitHub repos (42 indexed)</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 rounded bg-surface-container font-code-sm text-code-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-body-sm text-secondary">inventory_2</span>
+<span>Loaded 4 Featured Projects</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 rounded bg-surface-container font-code-sm text-code-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-body-sm text-tertiary">description</span>
+<span>Synced Architecture Blueprints</span>
+</div>
+</div>
+<!-- Response Narrative -->
+<div class="p-space-md rounded-xl rounded-tl-none bg-surface-container-lowest text-on-surface shadow-sm space-y-space-md">
+<p class="font-headline-sm text-headline-sm text-on-surface leading-snug">
+                  Girish is a Staff-level Full-Stack &amp; AI Systems Engineer with 9+ years bridging foundational model infrastructure with production product experiences.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  He specializes in low-latency LLM orchestration, distributed agent systems, and reactive TypeScript interfaces. His systems have served millions of daily queries with rigorous uptime, speculative planning mechanisms, and sub-second evaluation loops.
+                </p>
+<!-- Key Highlights Checklist -->
+<div class="space-y-2 pt-1">
+<span class="font-code-sm text-code-sm uppercase tracking-wider text-tertiary block font-semibold">Standout Milestones &amp; Engineering Impact</span>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-body-md mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">Architected real-time streaming RAG pipelines handling <strong>4.2M daily queries</strong> with p95 &lt; 280ms.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-body-md mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">Ex-Tech Lead at Scale AI / Anthropic ecosystem partners; led cross-functional teams of <strong>8+ senior engineers</strong>.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-body-md mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">Open source maintainer of <strong>'AgentKit-TS'</strong> (4.8k GitHub stars) and core contributor to vLLM batching kernels.</span>
+</div>
+</div>
+</div>
+<!-- Embedded Artifact Callout Card -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/60 flex items-center justify-between gap-space-sm hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-body-md">html</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-code-sm text-code-sm font-semibold text-on-surface truncate">Portfolio_Overview.html</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Live interactive artifact rendered in right pane</span>
+</div>
+</div>
+<span class="font-code-sm text-code-sm text-primary font-medium shrink-0 flex items-center gap-0.5">
+                    View Canvas
+                    <span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+<!-- Quick Prompt Suggestions Chips -->
+<div class="flex flex-wrap gap-1.5 pt-1">
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors shadow-sm flex items-center gap-1" type="button">
+<span>Tell me about his distributed inference work</span>
+<span class="material-symbols-outlined text-code-sm">north_east</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors shadow-sm flex items-center gap-1" type="button">
+<span>What is his preferred engineering tech stack?</span>
+<span class="material-symbols-outlined text-code-sm">north_east</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors shadow-sm flex items-center gap-1" type="button">
+<span>Schedule 30-min recruiter intro</span>
+<span class="material-symbols-outlined text-code-sm">calendar_month</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Chat Prompt Composer -->
+<div class="mt-space-lg pt-space-sm">
+<div class="flex flex-col rounded-xl bg-surface-container-lowest p-space-sm shadow-md">
+<textarea class="w-full bg-transparent resize-none outline-none font-body-md text-body-md text-on-surface placeholder:text-tertiary" placeholder="Ask anything about Girish's engineering craft, projects, or background..." rows="3"></textarea>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<!-- Model picker badge -->
+<button class="flex items-center gap-1 px-2 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-code-sm text-code-sm hover:bg-surface-container transition-colors" type="button">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>Claude 3.7 Sonnet</span>
+<span class="material-symbols-outlined text-code-sm text-tertiary">expand_more</span>
+</button>
+<!-- Attachment Button -->
+<button class="p-1 rounded-lg text-tertiary hover:text-on-surface hover:bg-surface-container-low transition-colors" title="Attach file or spec" type="button">
+<span class="material-symbols-outlined text-body-md">attach_file</span>
+</button>
+</div>
+<!-- Send Button -->
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-body-md">arrow_upward</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between px-space-xs pt-1">
+<span class="font-code-sm text-code-sm text-tertiary">Press <kbd class="px-1 py-0.5 rounded bg-surface-container text-on-surface-variant">Enter</kbd> to prompt assistant</span>
+<span class="font-code-sm text-code-sm text-tertiary">Context memory: 18.4k / 200k tokens</span>
+</div>
+</div>
+</div>
+<!-- Quick Suggested Prompts Sidebar Block (Inside Left Column) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-tertiary uppercase tracking-wider font-semibold">Suggested Prompts</span>
+<button class="font-code-sm text-code-sm text-primary hover:underline" type="button">Clear all</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-1.5">
+<div class="p-space-xs px-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between text-body-sm font-body-sm text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2 truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span>
+<span class="truncate">Who is Girish Khanna?</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary font-mono">active</span>
+</div>
+<div class="p-space-xs px-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between text-body-sm font-body-sm text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-body-sm text-tertiary shrink-0">code</span>
+<span class="truncate">Show top AI &amp; Full-Stack projects</span>
+</div>
+<span class="material-symbols-outlined text-code-sm text-tertiary">chevron_right</span>
+</div>
+<div class="p-space-xs px-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between text-body-sm font-body-sm text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-body-sm text-tertiary shrink-0">layers</span>
+<span class="truncate">Inspect tech stack &amp; experience</span>
+</div>
+<span class="material-symbols-outlined text-code-sm text-tertiary">chevron_right</span>
+</div>
+<div class="p-space-xs px-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between text-body-sm font-body-sm text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-body-sm text-tertiary shrink-0">mail</span>
+<span class="truncate">How to contact Girish?</span>
+</div>
+<span class="material-symbols-outlined text-code-sm text-tertiary">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT ARTIFACT CANVAS (Center-Right Artifacts Panel) -->
+<div class="xl:col-span-7 flex flex-col bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden">
+<!-- Claude-Style Artifact Header Bar -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-low">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex items-center justify-center w-7 h-7 rounded bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-body-md">data_object</span>
+</div>
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-code-sm text-code-sm font-bold text-on-surface truncate">Portfolio_Overview.html</span>
+<span class="font-code-sm text-code-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant">v2.1</span>
+<span class="hidden sm:inline-flex items-center gap-1 font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              Live Render
+            </span>
+</div>
+</div>
+<!-- Artifact Control Actions -->
+<div class="flex items-center gap-1">
+<div class="flex items-center bg-surface-container p-0.5 rounded-lg mr-1">
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm font-medium shadow-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-code-sm text-primary">visibility</span>
+              Preview
+            </button>
+<button class="px-space-sm py-1 rounded text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-code-sm">code</span>
+              Code
+            </button>
+</div>
+<button class="p-1.5 rounded-lg text-tertiary hover:text-on-surface hover:bg-surface-container transition-colors" title="Copy raw artifact" type="button">
+<span class="material-symbols-outlined text-body-md">content_copy</span>
+</button>
+<button class="p-1.5 rounded-lg text-tertiary hover:text-on-surface hover:bg-surface-container transition-colors" title="Pop out window" type="button">
+<span class="material-symbols-outlined text-body-md">open_in_new</span>
+</button>
+<button class="p-1.5 rounded-lg text-tertiary hover:text-on-surface hover:bg-surface-container transition-colors" title="Download Zip" type="button">
+<span class="material-symbols-outlined text-body-md">download</span>
+</button>
+</div>
+</div>
+<!-- Live Interactive Artifact Canvas Body -->
+<div class="p-space-lg flex flex-col gap-space-lg overflow-y-auto max-h-[calc(100vh-14rem)]">
+<!-- Artifact Hero Header -->
+<div class="relative overflow-hidden p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="relative shrink-0">
+<img alt="Girish Khanna Profile Portrait" class="w-16 h-16 rounded-xl object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5IZLsEWkLlLmzOfmMA-tEnA2gx8Xugg54oK5iuLLY2jtB7yQZdaOY5JoDzEmGui0Zgz3msjIfHARbkxpaOQaNvNaGMEz56p99T0jeCcxOzv22xCnOVq4zTUNrL39Hd-Flrxux2iwAuxOUUBDkjWCqisgv7ShAzvjSsQO7oHK57sGlKorJfC38lm3YUb33ubchrbNrbeszny3GR8KOhOxCpc2_is-f1q2I3BfO7kL6rTbiw0m_dObble7XkSxhlQ"/>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-secondary ring-2 ring-surface"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h1 class="font-headline-md text-headline-md text-on-surface">Girish Khanna</h1>
+<span class="font-label-md text-label-md px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-medium">Staff AI Architect</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                  Crafting reliable, scalable intelligent systems and delightful user interfaces. 9+ years delivering model infrastructure, low-latency streaming RAG, and multi-agent coordination.
+                </p>
+</div>
+</div>
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-1 shrink-0">
+<span class="font-code-sm text-code-sm text-secondary bg-secondary-fixed px-2 py-1 rounded-full font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                Open to Senior/Staff roles
+              </span>
+<span class="font-code-sm text-code-sm text-tertiary">SF Bay Area &amp; Remote</span>
+</div>
+</div>
+<!-- Highlight Metric Badges Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm mt-space-md pt-space-sm bg-surface-container-high/30 p-space-sm rounded-lg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">9+ Years</span>
+<span class="font-code-sm text-code-sm text-tertiary uppercase">Engineering Exp</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">4.8k ★</span>
+<span class="font-code-sm text-code-sm text-tertiary uppercase">GitHub Stars</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">4.2M / day</span>
+<span class="font-code-sm text-code-sm text-tertiary uppercase">Production QPS</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-secondary font-semibold">&lt; 280ms</span>
+<span class="font-code-sm text-code-sm text-tertiary uppercase">p95 Inference p95</span>
+</div>
+</div>
+</div>
+<!-- Interactive Artifact Tab Navigation -->
+<div class="flex items-center justify-between bg-surface-container-high/40 p-1 rounded-xl">
+<div class="flex items-center gap-1 overflow-x-auto">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm font-semibold shadow-sm flex items-center gap-1.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-body-sm text-primary">star</span>
+              Featured Projects (4)
+            </button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm font-medium flex items-center gap-1.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-body-sm">work_history</span>
+              Experience Timeline
+            </button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm font-medium flex items-center gap-1.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-body-sm">terminal</span>
+              Tech Stack &amp; Skills
+            </button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm font-medium flex items-center gap-1.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-body-sm">description</span>
+              Resume View
+            </button>
+</div>
+<span class="hidden md:inline-block font-code-sm text-code-sm text-tertiary pr-2">Interactive Canvas</span>
+</div>
+<!-- Featured Projects Grid (High Impact Technical Cards) -->
+<div class="grid grid-cols-1 gap-space-md">
+<!-- Project Card 1: OmniAgent v2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all shadow-sm flex flex-col gap-space-sm group">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">OmniAgent v2</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-medium">Production Live</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary mt-0.5">Distributed Autonomous Multi-Modal Workflow Orchestrator</span>
+</div>
+<div class="flex items-center gap-1 font-code-sm text-code-sm text-tertiary">
+<span class="material-symbols-outlined text-body-sm text-primary">star</span>
+<span>4.8k stars</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Multi-agent engine with speculative planning, dynamic tool-calling fallbacks, and real-time state synchronization across distributed worker nodes. Used by 12+ enterprise teams for mission-critical automation.
+            </p>
+<!-- Metrics Highlight Pill Bar -->
+<div class="flex flex-wrap items-center gap-space-xs py-1">
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">⚡ 380ms Latency Drop</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🛡️ 99.94% Fault Tolerance</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🔄 Redis Distributed State</span>
+</div>
+<!-- Tech Badges & Actions Strip -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs bg-surface-container-high/20 px-space-xs py-1 rounded">
+<div class="flex flex-wrap items-center gap-1.5 font-code-sm text-code-sm text-tertiary">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Python</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">FastChat</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Redis Streams</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">WebSockets</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Next.js 15</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-space-sm py-1 rounded-lg bg-primary-container text-on-primary font-body-sm text-body-sm font-medium hover:bg-primary transition-colors flex items-center gap-1" type="button">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-code-sm">open_in_new</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-code-sm">code</span>
+<span>GitHub</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-code-sm">article</span>
+<span>RFC</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project Card 2: KubeInfer -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all shadow-sm flex flex-col gap-space-sm group">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">KubeInfer: Auto-scaling vLLM Inference Mesh</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-surface-container-high text-tertiary font-medium">Infrastructure</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary mt-0.5">High-Throughput Distributed Model Serving on Kubernetes</span>
+</div>
+<span class="font-code-sm text-code-sm text-secondary bg-secondary-fixed px-2 py-0.5 rounded font-medium">3.4x Gain</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Pipelined model serving cluster with continuous batching and KV-cache offloading across heterogeneous GPU clusters. Features custom Go operator for predictive traffic autoscaling and spot instance fault tolerance.
+            </p>
+<div class="flex flex-wrap items-center gap-space-xs py-1">
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🚀 3.4x Throughput Gain</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">💰 42% GPU Cloud Cost Cut</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">📦 Kubernetes CRD Operator</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs bg-surface-container-high/20 px-space-xs py-1 rounded">
+<div class="flex flex-wrap items-center gap-1.5 font-code-sm text-code-sm text-tertiary">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">vLLM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Triton</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">CUDA</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Go</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Kubernetes</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>Benchmark Suite</span>
+<span class="material-symbols-outlined text-code-sm">open_in_new</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-code-sm">code</span>
+<span>Source Repo</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project Card 3: CanvasFlow -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all shadow-sm flex flex-col gap-space-sm group">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">CanvasFlow: AI-Augmented Spatial Canvas</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-surface-container-high text-tertiary font-medium">Frontend Systems</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary mt-0.5">Infinite Collaborative Workspace with Realtime Generative Layout</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary">WebGL 60 FPS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Infinite collaborative workspace featuring streaming diff-based code generation and reactive canvas state. Renders 50,000+ interactive nodes via WebGL hardware acceleration while syncing CRDTs peer-to-peer.
+            </p>
+<div class="flex flex-wrap items-center gap-space-xs py-1">
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">⚡ 60 FPS @ 50k Active Nodes</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🤝 Peer-to-Peer CRDT Sync (Yjs)</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">✨ Incremental Streaming AST Diffing</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs bg-surface-container-high/20 px-space-xs py-1 rounded">
+<div class="flex flex-wrap items-center gap-1.5 font-code-sm text-code-sm text-tertiary">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">React 19</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">TypeScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">WebGL/Pixi</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Yjs CRDT</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Tailwind</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>Interactive Canvas Demo</span>
+<span class="material-symbols-outlined text-code-sm">open_in_new</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>Case Study</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project Card 4: NeuralMemory -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all shadow-sm flex flex-col gap-space-sm group">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">NeuralMemory: Vector-Native Long-Term Store</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-medium">Rust Engine</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary mt-0.5">Hierarchical Semantic Indexing &amp; Contextual Pruning</span>
+</div>
+<span class="font-code-sm text-code-sm text-primary font-medium">94.2% Needle-Haystack</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Hierarchical semantic indexing engine with contextual pruning and hybrid BM25 + dense vector embeddings. Built in Rust for maximum memory safety and sub-millisecond similarity queries across 100M+ embeddings.
+            </p>
+<div class="flex flex-wrap items-center gap-space-xs py-1">
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🎯 94.2% Retrieval on 128k Token Windows</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">🦀 Zero-Cost Rust Abstractions</span>
+<span class="font-code-sm text-code-sm px-2 py-1 rounded bg-surface-container text-on-surface font-medium">⚡ gRPC Streaming Support</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs bg-surface-container-high/20 px-space-xs py-1 rounded">
+<div class="flex flex-wrap items-center gap-1.5 font-code-sm text-code-sm text-tertiary">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Rust</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Qdrant</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">Embeddings API</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">LangChain</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant">gRPC</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>PyPI / Cargo Package</span>
+<span class="material-symbols-outlined text-code-sm">open_in_new</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>Docs</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Artifact Bottom Contact & Booking CTA Bar -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col text-center md:text-left">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Interested in hiring or collaborating with Girish?</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Open for Staff/Lead AI Systems roles, technical advisories, and architecture consultations.</p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-2 shrink-0">
+<button class="px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-body-sm text-body-sm font-medium transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-sm">content_copy</span>
+              girish@khanna.ai
+            </button>
+<button class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-body-sm text-body-sm font-medium transition-colors shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-sm">calendar_month</span>
+              Schedule Technical Chat
+            </button>
+<button class="px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:opacity-90 font-body-sm text-body-sm font-medium transition-colors shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-sm">download</span>
+              Download Full CV
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-Side Micro-Interactions Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Allow seamless switching of preview tabs or copying mock triggers
+      const codePillButtons = document.querySelectorAll('button');
+      codePillButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          // Subtle active click ripple effect
+          btn.classList.add('scale-[0.98]');
+          setTimeout(() => btn.classList.remove('scale-[0.98]'), 120);
+        });
+      });
+    });
+  </script>
+</div></main></div></body></html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Girish Khanna // Tactical RPG Developer HUD</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed": "#7df4ff", "surface-tint": "#00dbe9", "on-tertiary": "#412d00", "on-primary": "#00363a", "secondary-container": "#9df800", "on-secondary": "#1f3700", "surface-container-highest": "#32353c", "surface": "#10131a", "on-surface-variant": "#b9cacb", "on-primary-container": "#006970", "on-secondary-fixed": "#102000", "on-error": "#690005", "on-error-container": "#ffdad6", "secondary": "#f9ffe8", "background": "#10131a", "outline": "#849495", "tertiary-fixed-dim": "#ffba20", "secondary-fixed": "#9ffb06", "on-background": "#e1e2eb", "on-primary-fixed": "#002022", "primary": "#dbfcff", "tertiary-fixed": "#ffdea8", "on-primary-fixed-variant": "#004f54", "error-container": "#93000a", "secondary-fixed-dim": "#8bdc00", "on-tertiary-fixed-variant": "#5e4200", "on-secondary-container": "#436e00", "outline-variant": "#3b494b", "tertiary-container": "#ffd386", "primary-fixed-dim": "#00dbe9", "on-secondary-fixed-variant": "#2f4f00", "on-tertiary-container": "#7d5800", "surface-container-high": "#272a31", "primary-container": "#00f0ff", "inverse-surface": "#e1e2eb", "surface-container": "#1d2026", "tertiary": "#fff4e8", "on-tertiary-fixed": "#271900", "surface-variant": "#32353c", "surface-container-low": "#191c22", "inverse-primary": "#006970", "surface-dim": "#10131a", "surface-container-lowest": "#0b0e14", "error": "#ffb4ab", "inverse-on-surface": "#2e3037", "surface-bright": "#363940", "on-surface": "#e1e2eb" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter-mobile": "0.75rem", "gutter": "1.5rem", "margin-mobile": "1rem", "margin": "2.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xl": "2.5rem" }, "fontFamily": { "display-lg-mobile": [ "Space Grotesk" ], "headline-xl-mobile": [ "Space Grotesk" ], "headline-sm": [ "Space Grotesk" ], "label-sm": [ "JetBrains Mono" ], "label-lg": [ "JetBrains Mono" ], "body-md": [ "Hanken Grotesk" ], "code-telemetry": [ "JetBrains Mono" ], "body-sm": [ "Hanken Grotesk" ], "label-md": [ "JetBrains Mono" ], "display-lg": [ "Space Grotesk" ], "headline-lg": [ "Space Grotesk" ], "body-lg": [ "Hanken Grotesk" ], "headline-md": [ "Space Grotesk" ], "headline-xl": [ "Space Grotesk" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "fontWeight": "700" } ], "headline-xl-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "500" } ], "label-sm": [ "10px", { "lineHeight": "14px", "fontWeight": "500" } ], "label-lg": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "code-telemetry": [ "11px", { "lineHeight": "16px", "fontWeight": "400" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "fontWeight": "500" } ], "display-lg": [ "56px", { "lineHeight": "64px", "fontWeight": "700" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "500" } ], "headline-xl": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="GK HUD Crest" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCAgcE6JpBBwuwFO_t2tNodET-UkVrzh3A5ON6dbs-QY8-vfj6AFTONzGJ_fJ7yP8lkrg7ue3_fV4Y6AoXiJTyuk7vAoEQgmWMoLO3UrY3VYlbEMU1wsij77guarVNsc0qaNq9-fQTVjSh9jqmuU24YO0aWDuMsz9z5swE7meQCFkt9bDY1SuqGAlIIi4NTeXp4gkmi2fm2QT2mXUNmuKi-WJbVHNzV_zMZR9QZvqub"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md text-primary tracking-widest uppercase">GIRISH KHANNA</span><span class="font-code-telemetry text-code-telemetry text-on-surface-variant">// LVL 24</span></div><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">FULL-STACK ARCHITECT</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-low"><span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span><span class="font-code-telemetry text-code-telemetry text-secondary-container tracking-wider">ONLINE // 12ms</span></div></div><div class="hidden lg:flex items-center gap-space-lg"><div class="flex flex-col gap-space-xs"><div class="flex justify-between items-center gap-space-md"><span class="font-label-sm text-label-sm text-primary uppercase">XP PROGRESS</span><span class="font-code-telemetry text-code-telemetry text-on-surface-variant">8,450 / 10,000</span></div><div class="w-32 h-1.5 bg-surface-container rounded-full overflow-hidden flex"><div class="h-full bg-primary-container w-[84.5%]"></div></div></div><div class="flex flex-col gap-space-xs"><div class="flex justify-between items-center gap-space-md"><span class="font-label-sm text-label-sm text-secondary-container uppercase">SYSTEM HP</span><span class="font-code-telemetry text-code-telemetry text-secondary-container">98% [NOMINAL]</span></div><div class="w-24 h-1.5 bg-surface-container rounded-full overflow-hidden flex"><div class="h-full bg-secondary-container w-[98%]"></div></div></div><div class="hidden 2xl:flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-high"><span class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-widest">&gt;&gt; OPEN FOR QUESTS &lt;&lt;</span></div></div><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low p-space-xs rounded" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded"><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase tracking-wider" data-path="character" href="#">CHARACTER</a><a aria-current="page" class="px-space-md py-space-xs transition-colors uppercase tracking-wider bg-primary-container text-on-primary-container font-headline-sm rounded" data-path="quest-log" href="#">QUEST LOG</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase tracking-wider" data-path="inventory" href="#">INVENTORY</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase tracking-wider" data-path="comms" href="#">COMMS</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex flex-col items-end"><span class="font-code-telemetry text-code-telemetry text-primary-fixed">SYNAPSE_ID: #7749</span><span class="font-code-telemetry text-code-telemetry text-on-surface-variant">SECTOR: ASIA-SOUTH-1</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk13DdRrWkd2rTVado4vo-_OQng26SWqREv2li7ixhSo8Cxlx2j3gHHGz5rr-RuM3soChkFtRlNjIC_gyVotYdSas8rDu0IA6L_Pm7Eg5916g-wiCrmT5X_NptkqW1NL3jet9tbTNwwzwIDF1CABW2qtZ3oO9EXwrQgOdjiUwPVZBKJzwumvqG1j3XZuT5X25dudIsJI_1BNhlrFrIbN88VrP_6IBqWZaUAcbZR88hU2PuRg4jSs-fNw904qU36A"/></div></div></header><main class="w-full pt-20 pb-16 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full text-on-surface select-none pb-12">
+<!-- HUD TELEMETRY SUB-HEADER -->
+<section class="w-full px-margin-mobile md:px-margin pt-4 pb-6">
+<div class="relative w-full p-space-md rounded bg-surface-container-low shadow-xl">
+<!-- Glow ambient backdrop -->
+<div class="absolute -top-12 left-1/4 w-96 h-28 bg-primary-container/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Operative Callout -->
+<div class="flex flex-wrap items-center gap-space-md">
+<div class="px-space-sm py-space-xs rounded bg-surface-container-high flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
+<span class="font-code-telemetry text-code-telemetry text-secondary-container font-semibold tracking-widest uppercase">REC_SYS // LIVE</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">PLAYER: GIRISH</span>
+<span class="font-code-telemetry text-code-telemetry text-primary-fixed-dim bg-surface-container px-space-xs py-0.5 rounded">LVL 24</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">ROLE: FULL-STACK ARCHITECT // COGNITIVE AGENT DEV</p>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-secondary-container/10">
+<span class="material-symbols-outlined text-sm text-secondary-container">radio_button_checked</span>
+<span class="font-code-telemetry text-code-telemetry text-secondary-container tracking-wider font-semibold">OPEN FOR QUESTS // CONTRACT READY</span>
+</div>
+</div>
+<!-- Telemetry Gauges (HP, Mana, XP) -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md min-w-[320px] lg:min-w-[560px]">
+<!-- HP Stat -->
+<div class="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-secondary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">favorite</span> HP INTEGRITY
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-secondary">3,850 / 4,000 (96%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden p-0.5">
+<div class="h-full bg-secondary-container rounded-full w-[96%] shadow-[0_0_8px_rgba(157,248,0,0.8)]"></div>
+</div>
+</div>
+<!-- MP / Energy Stat -->
+<div class="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">bolt</span> MANA / COMPUTE
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-primary">1,950 / 2,000 (97%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden p-0.5">
+<div class="h-full bg-primary-container rounded-full w-[97%] shadow-[0_0_8px_rgba(0,240,255,0.8)]"></div>
+</div>
+</div>
+<!-- XP Progress -->
+<div class="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-tertiary-fixed-dim flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">military_tech</span> LEVEL 24 PROGRESS
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-tertiary-fixed">8,450 / 10,000 XP</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden p-0.5">
+<div class="h-full bg-tertiary-fixed-dim rounded-full w-[84.5%] shadow-[0_0_8px_rgba(255,186,32,0.8)]"></div>
+</div>
+<span class="font-code-telemetry text-[9px] text-on-surface-variant text-right">LVL 24 → 25 IN 1,550 XP</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MAIN DUAL-PANE HUD VIEWPORT -->
+<main class="w-full px-margin-mobile md:px-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT PANEL: CHARACTER MODULE & COMBAT STATS -->
+<aside class="lg:col-span-4 xl:col-span-4 flex flex-col gap-space-lg">
+<!-- OPERATIVE AVATAR CARD -->
+<div class="relative rounded-lg bg-surface-container-low p-space-md shadow-2xl overflow-hidden">
+<!-- Corner reticle decals -->
+<div class="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-primary-container pointer-events-none"></div>
+<div class="absolute top-2 right-2 w-3 h-3 border-t-2 border-r-2 border-primary-container pointer-events-none"></div>
+<div class="absolute bottom-2 left-2 w-3 h-3 border-b-2 border-l-2 border-primary-container pointer-events-none"></div>
+<div class="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-primary-container pointer-events-none"></div>
+<!-- Section Title Plate -->
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-primary tracking-widest uppercase">
+<span class="material-symbols-outlined text-base">badge</span> OPERATIVE PROFILE
+          </div>
+<span class="font-code-telemetry text-code-telemetry text-secondary-container bg-surface-container-high px-space-xs rounded">ID: #GK-7749</span>
+</div>
+<!-- Avatar HUD Frame -->
+<div class="relative w-full aspect-square rounded overflow-hidden bg-surface-container-lowest group">
+<img alt="Girish Khanna Operative Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk13DdRrWkd2rTVado4vo-_OQng26SWqREv2li7ixhSo8Cxlx2j3gHHGz5rr-RuM3soChkFtRlNjIC_gyVotYdSas8rDu0IA6L_Pm7Eg5916g-wiCrmT5X_NptkqW1NL3jet9tbTNwwzwIDF1CABW2qtZ3oO9EXwrQgOdjiUwPVZBKJzwumvqG1j3XZuT5X25dudIsJI_1BNhlrFrIbN88VrP_6IBqWZaUAcbZR88hU2PuRg4jSs-fNw904qU36A"/>
+<!-- Digital grid & scanline overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<!-- Tactical reticle overlays -->
+<div class="absolute inset-0 p-3 pointer-events-none flex flex-col justify-between">
+<div class="flex justify-between items-center text-[10px] font-code-telemetry text-primary-fixed">
+<span>SCAN_RETICLE // 60FPS</span>
+<span>SYNAPSE: STABLE</span>
+</div>
+<div class="flex justify-center items-center">
+<span class="material-symbols-outlined text-primary-container/40 text-4xl animate-spin" style="animation-duration: 16s;">lens_blur</span>
+</div>
+<div class="flex justify-between items-end text-[10px] font-code-telemetry">
+<span class="text-secondary-fixed">CAM_FOV: 94.2°</span>
+<span class="text-tertiary-fixed-dim font-bold">CYBERWARE: MK-IV</span>
+</div>
+</div>
+</div>
+<!-- Operative Metadata Specs -->
+<div class="mt-space-md grid grid-cols-2 gap-space-xs text-body-sm font-body-sm">
+<div class="p-space-xs rounded bg-surface-container">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">CLASS</span>
+<span class="font-headline-sm text-sm text-on-surface font-semibold">Full-Stack / AI</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">BOUNTY</span>
+<span class="font-headline-sm text-sm text-secondary-container font-semibold">Tier-1 Contract</span>
+</div>
+<div class="col-span-2 p-space-xs rounded bg-surface-container">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">GUILD ALLIANCE</span>
+<span class="font-code-telemetry text-xs text-primary-fixed">Autonomous Systems &amp; Distributed Web</span>
+</div>
+</div>
+</div>
+<!-- ATTRIBUTE METERS / SKILL GAUGES -->
+<div class="rounded-lg bg-surface-container-low p-space-md shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-md text-label-md text-primary tracking-wider uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">tune</span> SYSTEM CAPACITIES
+          </span>
+<span class="font-code-telemetry text-code-telemetry text-on-surface-variant">MAX_TIER_V</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- FRONTEND STAT -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">devices</span> FRONTEND MASTERY
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-primary-container font-bold">95 / 100</span>
+</div>
+<div class="w-full h-2.5 rounded bg-surface-container-lowest p-0.5 flex gap-1">
+<div class="h-full bg-primary-container rounded w-[95%] shadow-[0_0_10px_rgba(0,240,255,0.7)]"></div>
+</div>
+<span class="font-code-telemetry text-[10px] text-on-surface-variant">React 19, Next.js, WebGL HUDs, Tailwind, Canvas</span>
+</div>
+<!-- BACKEND STAT -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">dns</span> BACKEND ARCHITECTURE
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-secondary-container font-bold">92 / 100</span>
+</div>
+<div class="w-full h-2.5 rounded bg-surface-container-lowest p-0.5 flex gap-1">
+<div class="h-full bg-secondary-container rounded w-[92%] shadow-[0_0_10px_rgba(157,248,0,0.7)]"></div>
+</div>
+<span class="font-code-telemetry text-[10px] text-on-surface-variant">Node.js, Go, Python Microservices, High-throughput APIs</span>
+</div>
+<!-- AI/ML STAT -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-primary-fixed flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">smart_toy</span> AI / AGENTS &amp; RAG
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-primary-fixed-dim font-bold">88 / 100</span>
+</div>
+<div class="w-full h-2.5 rounded bg-surface-container-lowest p-0.5 flex gap-1">
+<div class="h-full bg-primary-fixed-dim rounded w-[88%] shadow-[0_0_10px_rgba(0,219,233,0.7)]"></div>
+</div>
+<span class="font-code-telemetry text-[10px] text-on-surface-variant">LLM Agents, Vector Search, LangGraph, PyTorch</span>
+</div>
+<!-- DEVOPS STAT -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">cloud_done</span> CLOUD &amp; DEVOPS
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-tertiary-fixed-dim font-bold">85 / 100</span>
+</div>
+<div class="w-full h-2.5 rounded bg-surface-container-lowest p-0.5 flex gap-1">
+<div class="h-full bg-tertiary-fixed-dim rounded w-[85%] shadow-[0_0_10px_rgba(255,186,32,0.7)]"></div>
+</div>
+<span class="font-code-telemetry text-[10px] text-on-surface-variant">Docker, K8s, AWS CDK, CI/CD, Terraform</span>
+</div>
+</div>
+</div>
+<!-- COMBAT STATS MICRO-GRID -->
+<div class="rounded-lg bg-surface-container-low p-space-md shadow-xl flex flex-col gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">shield</span> SECONDARY ATTRIBUTES
+        </span>
+<div class="grid grid-cols-2 gap-space-xs text-center font-code-telemetry">
+<div class="bg-surface-container p-space-xs rounded flex flex-col">
+<span class="text-[10px] text-on-surface-variant">CODE VELOCITY</span>
+<span class="text-headline-sm text-base font-bold text-primary-container">+45% SPD</span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex flex-col">
+<span class="text-[10px] text-on-surface-variant">BUG RESIST</span>
+<span class="text-headline-sm text-base font-bold text-secondary-container">99.2% CRIT</span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex flex-col">
+<span class="text-[10px] text-on-surface-variant">ARCH SCORE</span>
+<span class="text-headline-sm text-base font-bold text-tertiary-fixed">S-RANK</span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex flex-col">
+<span class="text-[10px] text-on-surface-variant">CAFFEINE INTEGRAL</span>
+<span class="text-headline-sm text-base font-bold text-on-surface">94.0%</span>
+</div>
+</div>
+</div>
+<!-- DIRECT ACTION OPERATIVE DISPATCH BUTTONS -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-xs">
+<a class="w-full py-3 px-space-md rounded bg-primary-container text-on-primary-container font-headline-sm text-sm font-bold uppercase tracking-wider text-center flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(0,240,255,0.6)] transition-all" href="#cv-download">
+<span class="material-symbols-outlined text-base">download</span> DOWNLOAD DATA-SLATE (CV)
+        </a>
+<a class="w-full py-3 px-space-md rounded bg-surface-container-high text-primary font-headline-sm text-sm font-semibold uppercase tracking-wider text-center flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-colors" href="mailto:girish.khanna@terminal.dev">
+<span class="material-symbols-outlined text-base">send</span> DIRECT TRANSMISSION (EMAIL)
+        </a>
+</div>
+</aside>
+<!-- RIGHT/CENTER PANEL: QUEST LOG & ACTIVE MISSIONS (2x2 Grid) -->
+<section class="lg:col-span-8 xl:col-span-8 flex flex-col gap-space-md">
+<!-- QUEST LOG TELEMETRY TOOLBAR -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<!-- Filter Tabs -->
+<div class="flex flex-wrap items-center gap-1 font-label-md text-label-md">
+<button class="px-space-sm py-1.5 rounded bg-primary-container text-on-primary-container font-semibold transition-all">
+            ALL MISSIONS (14)
+          </button>
+<button class="px-space-sm py-1.5 rounded bg-surface-container text-tertiary-fixed hover:bg-surface-container-high transition-colors">
+            ★ LEGENDARY (4)
+          </button>
+<button class="px-space-sm py-1.5 rounded bg-surface-container text-primary hover:bg-surface-container-high transition-colors">
+            ◆ EPIC (6)
+          </button>
+<button class="px-space-sm py-1.5 rounded bg-surface-container text-secondary-container hover:bg-surface-container-high transition-colors">
+            ▲ RARE (4)
+          </button>
+</div>
+<!-- Sort & Scan Bar -->
+<div class="flex items-center gap-space-sm">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-2 text-xs text-on-surface-variant pointer-events-none">search</span>
+<input class="pl-7 pr-3 py-1 text-xs font-code-telemetry bg-surface-container-lowest text-primary rounded placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary-container w-36 sm:w-44" placeholder="SCAN_DATABASE..." type="text"/>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container text-xs font-code-telemetry text-on-surface-variant flex items-center gap-1 hover:text-on-surface">
+            SORT: XP <span class="material-symbols-outlined text-xs">arrow_downward</span>
+</button>
+</div>
+</div>
+<!-- 2X2 MISSION / QUEST CARDS GRID -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- QUEST CARD 1: LEGENDARY TIER -->
+<div class="relative rounded-lg bg-surface-container p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:scale-[1.01] hover:shadow-[0_0_25px_rgba(255,186,32,0.25)] group">
+<!-- Corner Decal -->
+<div class="absolute top-0 right-0 w-12 h-12 overflow-hidden pointer-events-none">
+<div class="w-16 h-4 bg-tertiary-fixed-dim/20 transform rotate-45 translate-x-3 -translate-y-1"></div>
+</div>
+<div>
+<!-- Header Badge -->
+<div class="flex items-center justify-between gap-space-xs pb-space-sm mb-space-sm">
+<span class="font-label-sm text-[10px] text-tertiary-fixed-dim font-bold tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim">star</span>
+                &gt;&gt; LEGENDARY // MAIN CAMPAIGN &lt;&lt;
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-on-surface-variant">ARCH_01</span>
+</div>
+<!-- Title & Reward -->
+<h3 class="font-headline-md text-headline-sm text-on-surface font-bold tracking-tight group-hover:text-tertiary-fixed transition-colors">
+              OmniMind: Autonomous Multi-Agent AI Swarm
+            </h3>
+<div class="mt-1 flex items-center gap-space-xs font-code-telemetry text-code-telemetry text-tertiary-fixed">
+<span class="material-symbols-outlined text-xs">toll</span>
+<span>+4,500 XP // LOOT: PRODUCTION READY</span>
+</div>
+<!-- Objective Description -->
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Engineered a decentralized orchestrator managing 15+ specialized AI agents for real-time code vulnerability analysis and automated PR refactoring with a 40% latency reduction.
+            </p>
+<!-- Tech Stack Loot Drops -->
+<div class="mt-space-md flex flex-wrap gap-1 font-code-telemetry text-[11px]">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">Python</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">FastAPI</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">LangGraph</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">Qdrant Vector DB</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">Docker</span>
+</div>
+</div>
+<!-- Bottom Action Deck -->
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<button class="px-space-md py-2 rounded bg-tertiary-fixed-dim text-on-tertiary font-headline-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1 shadow-md hover:bg-tertiary-fixed transition-all">
+              LAUNCH MISSION <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+<a class="font-code-telemetry text-code-telemetry text-on-surface-variant hover:text-tertiary-fixed transition-colors flex items-center gap-1" href="#">
+              VIEW INTEL <span class="material-symbols-outlined text-xs">terminal</span>
+</a>
+</div>
+</div>
+<!-- QUEST CARD 2: EPIC TIER -->
+<div class="relative rounded-lg bg-surface-container p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:scale-[1.01] hover:shadow-[0_0_25px_rgba(0,240,255,0.25)] group">
+<!-- Corner Decal -->
+<div class="absolute top-0 right-0 w-12 h-12 overflow-hidden pointer-events-none">
+<div class="w-16 h-4 bg-primary-container/20 transform rotate-45 translate-x-3 -translate-y-1"></div>
+</div>
+<div>
+<!-- Header Badge -->
+<div class="flex items-center justify-between gap-space-xs pb-space-sm mb-space-sm">
+<span class="font-label-sm text-[10px] text-primary-container font-bold tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">diamond</span>
+                &gt;&gt; EPIC QUEST // ARCHITECTURE &lt;&lt;
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-on-surface-variant">ARCH_02</span>
+</div>
+<!-- Title & Reward -->
+<h3 class="font-headline-md text-headline-sm text-on-surface font-bold tracking-tight group-hover:text-primary transition-colors">
+              NexusFlow: Financial Telemetry Engine
+            </h3>
+<div class="mt-1 flex items-center gap-space-xs font-code-telemetry text-code-telemetry text-primary-container">
+<span class="material-symbols-outlined text-xs">toll</span>
+<span>+3,200 XP // LOOT: 99.99% UPTIME</span>
+</div>
+<!-- Objective Description -->
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Architected distributed WebSocket stream processing 250,000 tx/sec with sub-5ms rendering on customizable WebGL trading dashboards and multi-tenant telemetry.
+            </p>
+<!-- Tech Stack Loot Drops -->
+<div class="mt-space-md flex flex-wrap gap-1 font-code-telemetry text-[11px]">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Next.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">TypeScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Rust WASM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Redis Streams</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Tailwind</span>
+</div>
+</div>
+<!-- Bottom Action Deck -->
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<button class="px-space-md py-2 rounded bg-primary-container text-on-primary-container font-headline-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1 shadow-md hover:bg-primary-fixed transition-all">
+              LAUNCH MISSION <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+<a class="font-code-telemetry text-code-telemetry text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+              VIEW INTEL <span class="material-symbols-outlined text-xs">terminal</span>
+</a>
+</div>
+</div>
+<!-- QUEST CARD 3: EPIC TIER -->
+<div class="relative rounded-lg bg-surface-container p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:scale-[1.01] hover:shadow-[0_0_25px_rgba(0,240,255,0.25)] group">
+<!-- Corner Decal -->
+<div class="absolute top-0 right-0 w-12 h-12 overflow-hidden pointer-events-none">
+<div class="w-16 h-4 bg-primary-container/20 transform rotate-45 translate-x-3 -translate-y-1"></div>
+</div>
+<div>
+<!-- Header Badge -->
+<div class="flex items-center justify-between gap-space-xs pb-space-sm mb-space-sm">
+<span class="font-label-sm text-[10px] text-primary-container font-bold tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">diamond</span>
+                &gt;&gt; EPIC QUEST // FULL-STACK APP &lt;&lt;
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-on-surface-variant">ARCH_03</span>
+</div>
+<!-- Title & Reward -->
+<h3 class="font-headline-md text-headline-sm text-on-surface font-bold tracking-tight group-hover:text-primary transition-colors">
+              HyperCanvas: Spatial Collaborative Board
+            </h3>
+<div class="mt-1 flex items-center gap-space-xs font-code-telemetry text-code-telemetry text-primary-container">
+<span class="material-symbols-outlined text-xs">toll</span>
+<span>+2,800 XP // LOOT: 50K ACTIVE USERS</span>
+</div>
+<!-- Objective Description -->
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Zero-latency multi-user canvas powered by CRDTs, infinite 2D viewport rendering, spatial audio nodes, and real-time cursor synchronizations for design teams.
+            </p>
+<!-- Tech Stack Loot Drops -->
+<div class="mt-space-md flex flex-wrap gap-1 font-code-telemetry text-[11px]">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">React</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">WebRTC</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Node.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Canvas API</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary">Kubernetes</span>
+</div>
+</div>
+<!-- Bottom Action Deck -->
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<button class="px-space-md py-2 rounded bg-primary-container text-on-primary-container font-headline-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1 shadow-md hover:bg-primary-fixed transition-all">
+              LAUNCH MISSION <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+<a class="font-code-telemetry text-code-telemetry text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+              VIEW INTEL <span class="material-symbols-outlined text-xs">terminal</span>
+</a>
+</div>
+</div>
+<!-- QUEST CARD 4: RARE TIER -->
+<div class="relative rounded-lg bg-surface-container p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:scale-[1.01] hover:shadow-[0_0_25px_rgba(157,248,0,0.25)] group">
+<!-- Corner Decal -->
+<div class="absolute top-0 right-0 w-12 h-12 overflow-hidden pointer-events-none">
+<div class="w-16 h-4 bg-secondary-container/20 transform rotate-45 translate-x-3 -translate-y-1"></div>
+</div>
+<div>
+<!-- Header Badge -->
+<div class="flex items-center justify-between gap-space-xs pb-space-sm mb-space-sm">
+<span class="font-label-sm text-[10px] text-secondary-container font-bold tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-secondary-container">change_history</span>
+                &gt;&gt; RARE MISSION // DEVOPS &amp; CLOUD &lt;&lt;
+              </span>
+<span class="font-code-telemetry text-code-telemetry text-on-surface-variant">ARCH_04</span>
+</div>
+<!-- Title & Reward -->
+<h3 class="font-headline-md text-headline-sm text-on-surface font-bold tracking-tight group-hover:text-secondary transition-colors">
+              KubeSentinel: Automated Cluster Sentry
+            </h3>
+<div class="mt-1 flex items-center gap-space-xs font-code-telemetry text-code-telemetry text-secondary-container">
+<span class="material-symbols-outlined text-xs">toll</span>
+<span>+1,900 XP // LOOT: -38% AWS SPEND</span>
+</div>
+<!-- Objective Description -->
+<p class="mt-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              Autonomous Kubernetes daemon predicting cluster load spikes, auto-scaling spot nodes, and preempting node failures with predictive regression heuristics.
+            </p>
+<!-- Tech Stack Loot Drops -->
+<div class="mt-space-md flex flex-wrap gap-1 font-code-telemetry text-[11px]">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary-container">Go</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary-container">K8s Operator</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary-container">AWS CDK</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary-container">Prometheus</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary-container">Grafana</span>
+</div>
+</div>
+<!-- Bottom Action Deck -->
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<button class="px-space-md py-2 rounded bg-secondary-container text-on-secondary font-headline-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1 shadow-md hover:bg-secondary-fixed transition-all">
+              LAUNCH MISSION <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+<a class="font-code-telemetry text-code-telemetry text-on-surface-variant hover:text-secondary-container transition-colors flex items-center gap-1" href="#">
+              VIEW INTEL <span class="material-symbols-outlined text-xs">terminal</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BOTTOM RPG EQUIPMENT HOTBAR / SKILL QUICK-SLOTS -->
+<footer class="w-full px-margin-mobile md:px-margin mt-space-xl">
+<div class="rounded-lg bg-surface-container-low p-space-md shadow-2xl flex flex-col gap-space-sm">
+<!-- Dock Header Plate -->
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-space-xs text-primary font-bold tracking-widest uppercase">
+<span class="material-symbols-outlined text-base">apps</span>
+          SKILL INVENTORY // HOTBAR QUICK-SLOTS [NUMPAD 1-8]
+        </div>
+<div class="font-code-telemetry text-code-telemetry text-on-surface-variant hidden sm:block">
+          STATUS: 8 / 8 EQUIPPED // RUNTIME CACHE HOT
+        </div>
+</div>
+<!-- 8 RPG Hotbar Quick-Slots -->
+<div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-space-xs">
+<!-- Slot 1 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[1]</span>
+<span class="material-symbols-outlined text-primary-container text-2xl group-hover:scale-110 transition-transform">code_blocks</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">React 19</span>
+<span class="font-code-telemetry text-[9px] text-secondary-container">MASTER</span>
+</div>
+<!-- Slot 2 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[2]</span>
+<span class="material-symbols-outlined text-primary text-2xl group-hover:scale-110 transition-transform">data_object</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">TypeScript</span>
+<span class="font-code-telemetry text-[9px] text-secondary-container">MASTER</span>
+</div>
+<!-- Slot 3 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[3]</span>
+<span class="material-symbols-outlined text-secondary-container text-2xl group-hover:scale-110 transition-transform">terminal</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">Node.js</span>
+<span class="font-code-telemetry text-[9px] text-primary-fixed">EXPERT</span>
+</div>
+<!-- Slot 4 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[4]</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-2xl group-hover:scale-110 transition-transform">pest_control</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">Python</span>
+<span class="font-code-telemetry text-[9px] text-primary-fixed">EXPERT</span>
+</div>
+<!-- Slot 5 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[5]</span>
+<span class="material-symbols-outlined text-primary-container text-2xl group-hover:scale-110 transition-transform">deployed_code</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">Docker</span>
+<span class="font-code-telemetry text-[9px] text-outline">SPECIALIST</span>
+</div>
+<!-- Slot 6 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[6]</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-2xl group-hover:scale-110 transition-transform">cloud</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">AWS Cloud</span>
+<span class="font-code-telemetry text-[9px] text-outline">SPECIALIST</span>
+</div>
+<!-- Slot 7 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[7]</span>
+<span class="material-symbols-outlined text-secondary-container text-2xl group-hover:scale-110 transition-transform">layers</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">Next / TW</span>
+<span class="font-code-telemetry text-[9px] text-secondary-container">MASTER</span>
+</div>
+<!-- Slot 8 -->
+<div class="relative p-space-xs rounded bg-surface-container flex flex-col items-center justify-center gap-1 group cursor-pointer hover:bg-surface-container-high transition-all">
+<span class="absolute top-1 left-1.5 font-code-telemetry text-[9px] text-primary-container font-bold">[8]</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-2xl group-hover:scale-110 transition-transform">database</span>
+<span class="font-headline-sm text-xs font-semibold text-on-surface">GraphQL/SQL</span>
+<span class="font-code-telemetry text-[9px] text-primary-fixed">EXPERT</span>
+</div>
+</div>
+<!-- Real-Time Console Ticker -->
+<div class="mt-space-xs pt-space-xs flex flex-wrap items-center justify-between font-code-telemetry text-[11px] text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="text-secondary-container">&gt;&gt;</span>
+<span class="text-on-surface">SYSTEM: ALL MODULES NOMINAL // GIRISH_OS v4.19.0 // READY TO DEPLOY</span>
+</div>
+<div class="text-primary-container font-semibold">
+          LATENCY: 12ms // BUFFER: OK
+        </div>
+</div>
+</div>
+</footer>
+</div></main><footer class="fixed bottom-0 left-0 right-0 z-40 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-12 w-full px-margin flex items-center justify-between text-on-surface-variant font-code-telemetry text-code-telemetry"><div><span class="text-primary-container">[SYS_CORE]</span> KERNEL 6.12.9-GK-RT-AMD64 // SHADER_CLOCK: 2520MHz</div><div class="hidden md:flex items-center gap-space-lg"><span class="text-secondary-fixed-dim">SYS_STABILITY: 99.98%</span><span class="text-tertiary-fixed-dim">ENCRYPTION: QUANTUM_256</span><span>UPTIME: 1420:44:12</span></div><div>© 2025 GIRISH KHANNA. PROTOCOL TERMINAL.</div></div></footer></body></html>

@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"tertiary":"#45dfa4","inverse-primary":"#674bb5","tertiary-fixed":"#68fcbf","secondary-fixed-dim":"#7bd0ff","on-primary":"#381385","on-tertiary":"#003825","on-tertiary-fixed":"#002114","on-secondary-fixed-variant":"#004c69","outline":"#948e9d","surface-container":"#182028","on-primary-fixed-variant":"#4f319c","tertiary-container":"#00b37e","error":"#ffb4ab","surface-container-low":"#141c24","primary-fixed-dim":"#cebdff","secondary":"#7bd0ff","secondary-fixed":"#c4e7ff","surface-bright":"#313a43","primary":"#cebdff","error-container":"#93000a","tertiary-fixed-dim":"#45dfa4","surface-container-lowest":"#060f16","on-secondary-fixed":"#001e2c","primary-container":"#a78bfa","surface-variant":"#2d363e","outline-variant":"#494552","on-surface":"#dae3ee","background":"#0b141c","secondary-container":"#00a6e0","on-secondary":"#00354a","on-surface-variant":"#cac4d4","on-tertiary-fixed-variant":"#005137","on-secondary-container":"#00374d","surface-container-highest":"#2d363e","surface-dim":"#0b141c","on-primary-container":"#3c1989","on-error-container":"#ffdad6","surface-tint":"#cebdff","inverse-on-surface":"#29313a","surface":"#0b141c","on-error":"#690005","on-primary-fixed":"#21005e","inverse-surface":"#dae3ee","primary-fixed":"#e8ddff","on-tertiary-container":"#003d28","on-background":"#dae3ee","surface-container-high":"#222b33"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"1rem","margin":"1rem","space-lg":"1.25rem","margin-desktop":"2rem","space-md":"0.75rem","gutter-desktop":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-xl":"2rem"},"fontFamily":{"headline-md":["Inter"],"display-mobile":["Inter"],"headline-lg-mobile":["Inter"],"code-md":["JetBrains Mono"],"headline-lg":["Inter"],"code-lg":["JetBrains Mono"],"label-sm":["JetBrains Mono"],"body-lg":["Inter"],"label-md":["JetBrains Mono"],"display":["Inter"],"body-md":["Inter"],"headline-sm":["Inter"]},"fontSize":{"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"500"}],"display-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"code-md":["13px",{"lineHeight":"20px","letterSpacing":"0","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"code-lg":["15px",{"lineHeight":"24px","letterSpacing":"0","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased select-none"><header class="fixed top-0 left-0 right-0 h-10 bg-surface-container-lowest z-50 flex items-center justify-between px-space-md shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-sm w-48"><div class="flex items-center gap-1.5"><div class="w-3 h-3 rounded-full bg-error"></div><div class="w-3 h-3 rounded-full bg-secondary-container"></div><div class="w-3 h-3 rounded-full bg-tertiary-container"></div></div></div><div class="flex-1 max-w-xl mx-auto"><div class="flex items-center justify-center gap-space-xs px-space-md py-0.5 rounded bg-surface-container-low text-on-surface-variant font-code-md text-code-md cursor-pointer hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[16px]">search</span><span>girish-khanna-portfolio - Girish Khanna (Workspace) - Cursor</span><span class="ml-space-md px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">⌘P</span></div></div><div class="flex items-center gap-space-sm justify-end w-48"><button class="w-7 h-7 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Split Editor Right"><span class="material-symbols-outlined text-[18px]">vertical_split</span></button><button class="w-7 h-7 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Toggle Panel"><span class="material-symbols-outlined text-[18px]">bottom_panel_open</span></button><button class="w-7 h-7 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Customize Layout"><span class="material-symbols-outlined text-[18px]">space_dashboard</span></button><div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[14px]">person</span></div></div></header><aside class="fixed left-0 top-10 bottom-6 w-12 bg-surface-container-lowest z-40 flex flex-col justify-between items-center py-space-sm"><nav class="flex flex-col items-center gap-space-xs w-full" data-active-classes="bg-surface-container-high text-primary"><a aria-current="page" class="w-full h-10 flex items-center justify-center relative transition-colors bg-surface-container-high text-primary" data-path="about" href="#"><span class="material-symbols-outlined text-[20px]">folder</span></a><a class="w-full h-10 flex items-center justify-center relative text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="global-search" href="#"><span class="material-symbols-outlined text-[20px]">search</span></a><a class="w-full h-10 flex items-center justify-center relative text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="source-control" href="#"><span class="material-symbols-outlined text-[20px]">commit</span><span class="absolute top-1 right-2 px-1 rounded-full bg-primary text-on-primary font-label-sm text-[9px] leading-3">2</span></a><a class="w-full h-10 flex items-center justify-center relative text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="ai-copilot" href="#"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></a><a class="w-full h-10 flex items-center justify-center relative text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="extensions" href="#"><span class="material-symbols-outlined text-[20px]">extension</span></a></nav><div class="flex flex-col items-center gap-space-xs w-full"><a class="w-full h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="user-profile" href="#"><div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[14px]">person</span></div></a><a class="w-full h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span></a></div></aside><div class="fixed left-12 top-10 bottom-6 w-60 bg-surface-container-low z-30 flex flex-col"><div class="h-8 px-space-md flex items-center justify-between bg-surface-container-low text-on-surface-variant font-label-md text-label-md tracking-wider uppercase"><span class="truncate font-code-md text-[11px]">Explorer: Girish-Portfolio</span><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] cursor-pointer hover:text-on-surface">note_add</span><span class="material-symbols-outlined text-[16px] cursor-pointer hover:text-on-surface">create_new_folder</span><span class="material-symbols-outlined text-[16px] cursor-pointer hover:text-on-surface">refresh</span><span class="material-symbols-outlined text-[16px] cursor-pointer hover:text-on-surface">collapse_all</span></div></div><div class="flex-1 overflow-y-auto py-space-xs"><nav class="flex flex-col" data-active-classes="bg-surface-container text-primary font-medium"><div class="px-space-sm py-1 flex items-center gap-1.5 text-on-surface-variant cursor-pointer hover:bg-surface-container/60 hover:text-on-surface"><span class="material-symbols-outlined text-[14px]">expand_more</span><span class="material-symbols-outlined text-[16px] text-primary">folder_open</span><span class="font-code-md text-code-md">projects</span></div><div class="flex flex-col pl-space-md"><a class="h-6 px-space-sm flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="ai-agent-studio" href="#"><span class="material-symbols-outlined text-[15px] text-secondary">code_blocks</span><span class="truncate">ai-agent-studio.tsx</span></a><a class="h-6 px-space-sm flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="cloud-mesh" href="#"><span class="material-symbols-outlined text-[15px] text-secondary-container">cloud</span><span class="truncate">cloud-mesh.go</span></a><a class="h-6 px-space-sm flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="realtime-canvas" href="#"><span class="material-symbols-outlined text-[15px] text-secondary-fixed-dim">draw</span><span class="truncate">realtime-canvas.ts</span></a></div><div class="my-space-xs"></div><a aria-current="page" class="h-6 px-space-md flex items-center gap-1.5 transition-colors bg-surface-container text-primary font-medium" data-path="about" href="#"><span class="material-symbols-outlined text-[15px] text-tertiary">description</span><span class="truncate">about.md</span></a><a class="h-6 px-space-md flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="experience" href="#"><span class="material-symbols-outlined text-[15px] text-secondary">data_object</span><span class="truncate">experience.json</span></a><a class="h-6 px-space-md flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="skills" href="#"><span class="material-symbols-outlined text-[15px] text-secondary-fixed-dim">code</span><span class="truncate">skills.ts</span></a><a class="h-6 px-space-md flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="contact" href="#"><span class="material-symbols-outlined text-[15px] text-tertiary-container">terminal</span><span class="truncate">contact.sh</span></a><a class="h-6 px-space-md flex items-center gap-1.5 text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-code-md text-code-md transition-colors" data-path="resume" href="#"><span class="material-symbols-outlined text-[15px] text-error">picture_as_pdf</span><span class="truncate">resume.pdf</span></a></nav><div class="mt-space-md"><div class="h-6 px-space-sm flex items-center gap-1 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider cursor-pointer hover:bg-surface-container/60 hover:text-on-surface"><span class="material-symbols-outlined text-[14px]">chevron_right</span><span>Outline</span></div><div class="h-6 px-space-sm flex items-center gap-1 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider cursor-pointer hover:bg-surface-container/60 hover:text-on-surface"><span class="material-symbols-outlined text-[14px]">chevron_right</span><span>Timeline</span></div></div></div></div><div class="pl-72"><main class="relative pt-10 pb-6 w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<!-- TOP EDITOR TABS BAR -->
+<div class="flex flex-col w-full sticky top-0 z-20 bg-surface-container-low shadow-sm">
+<!-- Tab Strip -->
+<div class="flex items-center justify-between h-9 px-space-xs bg-surface-container-lowest overflow-x-auto">
+<div class="flex items-center h-full gap-0.5">
+<!-- Active Tab: about.md -->
+<div class="group relative flex items-center h-full px-space-md bg-surface text-on-surface cursor-pointer select-none">
+<!-- Active Accent Indicator -->
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-primary"></div>
+<span class="material-symbols-outlined text-[16px] text-tertiary mr-1.5">description</span>
+<span class="font-code-md text-code-md mr-2">about.md</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mr-2" title="Unsaved changes"></span>
+<button class="w-4 h-4 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Close Tab">
+<span class="material-symbols-outlined text-[12px]">close</span>
+</button>
+</div>
+<!-- Inactive Tab: ai-agent-studio.tsx -->
+<div class="group flex items-center h-full px-space-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface cursor-pointer select-none transition-colors">
+<span class="material-symbols-outlined text-[16px] text-secondary mr-1.5">code_blocks</span>
+<span class="font-code-md text-code-md mr-2">ai-agent-studio.tsx</span>
+<button class="w-4 h-4 rounded flex items-center justify-center opacity-0 group-hover:opacity-100 text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-opacity" title="Close Tab">
+<span class="material-symbols-outlined text-[12px]">close</span>
+</button>
+</div>
+<!-- Inactive Tab: cloud-mesh.go -->
+<div class="group flex items-center h-full px-space-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface cursor-pointer select-none transition-colors">
+<span class="material-symbols-outlined text-[16px] text-secondary-container mr-1.5">cloud</span>
+<span class="font-code-md text-code-md mr-2">cloud-mesh.go</span>
+<button class="w-4 h-4 rounded flex items-center justify-center opacity-0 group-hover:opacity-100 text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-opacity" title="Close Tab">
+<span class="material-symbols-outlined text-[12px]">close</span>
+</button>
+</div>
+</div>
+<!-- Tab Bar Top-Right Tool Actions -->
+<div class="flex items-center gap-space-xs px-space-sm text-on-surface-variant">
+<button class="px-2 py-0.5 rounded flex items-center gap-1 bg-surface-container text-primary font-label-sm text-label-sm" title="MDX Dual Preview Activated">
+<span class="material-symbols-outlined text-[14px]">preview</span>
+<span>Live MDX</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Split Editor Right">
+<span class="material-symbols-outlined text-[16px]">vertical_split</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Toggle Code Lens">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="More Actions">
+<span class="material-symbols-outlined text-[16px]">more_horiz</span>
+</button>
+</div>
+</div>
+<!-- Sticky Breadcrumbs Bar -->
+<div class="h-6 px-space-md bg-surface flex items-center gap-1 text-on-surface-variant font-code-md text-[11px] select-none">
+<span class="hover:text-on-surface cursor-pointer">girish-portfolio</span>
+<span class="text-outline-variant">›</span>
+<span class="hover:text-on-surface cursor-pointer flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">description</span>
+        about.md
+      </span>
+<span class="text-outline-variant">›</span>
+<span class="text-primary font-medium flex items-center gap-1">
+<span class="text-secondary">#</span> Girish Khanna
+      </span>
+<div class="ml-auto flex items-center gap-space-md font-label-sm text-label-sm">
+<span class="text-tertiary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Ready to Compile
+        </span>
+<span class="text-outline">UTF-8</span>
+</div>
+</div>
+</div>
+<!-- WORKSPACE BODY: SPLIT VIEW (Code Left, MDX Interactive Preview Center/Right, Minimap Right) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 w-full min-h-[calc(100vh-280px)] bg-surface">
+<!-- LEFT PANE: Syntax-Highlighted Markdown / Frontmatter Source (Col 1-5) -->
+<div class="xl:col-span-5 flex bg-surface overflow-x-auto relative">
+<!-- Line Number Gutter -->
+<div class="w-12 py-space-sm bg-surface-container-lowest flex flex-col items-end pr-space-xs font-code-md text-[12px] text-outline-variant select-none shrink-0">
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>1</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>2</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>3</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>4</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>5</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>6</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="w-1 h-3 bg-tertiary-container rounded"></span>7</div>
+<div class="h-5 leading-5">8</div>
+<div class="h-5 leading-5 flex items-center gap-1"><span class="material-symbols-outlined text-[10px] text-on-surface-variant">expand_more</span>9</div>
+<div class="h-5 leading-5">10</div>
+<div class="h-5 leading-5">11</div>
+<div class="h-5 leading-5">12</div>
+<div class="h-5 leading-5">13</div>
+<div class="h-5 leading-5">14</div>
+<div class="h-5 leading-5">15</div>
+<div class="h-5 leading-5">16</div>
+<div class="h-5 leading-5">17</div>
+<div class="h-5 leading-5">18</div>
+<div class="h-5 leading-5">19</div>
+<div class="h-5 leading-5">20</div>
+<div class="h-5 leading-5">21</div>
+<div class="h-5 leading-5">22</div>
+<div class="h-5 leading-5">23</div>
+<div class="h-5 leading-5">24</div>
+<div class="h-5 leading-5">25</div>
+<div class="h-5 leading-5">26</div>
+<div class="h-5 leading-5">27</div>
+<div class="h-5 leading-5">28</div>
+<div class="h-5 leading-5">29</div>
+<div class="h-5 leading-5">30</div>
+<div class="h-5 leading-5">31</div>
+<div class="h-5 leading-5">32</div>
+<div class="h-5 leading-5">33</div>
+<div class="h-5 leading-5">34</div>
+<div class="h-5 leading-5">35</div>
+</div>
+<!-- Code Text Stream -->
+<div class="flex-1 py-space-sm pl-space-md pr-space-lg font-code-md text-[13px] leading-5 text-on-surface whitespace-pre select-text overflow-hidden">
+<span class="text-outline-variant">---</span>
+<span class="text-secondary">name</span>: <span class="text-tertiary">"Girish Khanna"</span>
+<span class="text-secondary">role</span>: <span class="text-tertiary">"Staff Full-Stack &amp; AI Systems Architect"</span>
+<span class="text-secondary">location</span>: <span class="text-tertiary">"San Francisco, CA • Open to Remote"</span>
+<span class="text-secondary">status</span>: <span class="text-tertiary">"🟢 Available for Full-Stack &amp; AI Roles"</span>
+<span class="text-secondary">specialties</span>:
+  - <span class="text-primary-fixed-dim">"Autonomous LLM Swarms"</span>
+  - <span class="text-primary-fixed-dim">"Distributed Microservices (Go)"</span>
+  - <span class="text-primary-fixed-dim">"Real-Time WebSockets &amp; CRDTs"</span>
+  - <span class="text-primary-fixed-dim">"Interactive Visual WebGL / 3D"</span>
+<span class="text-secondary">metrics</span>:
+  <span class="text-secondary-fixed-dim">years_exp</span>: <span class="text-tertiary-fixed">7</span>
+<span class="text-secondary-fixed-dim">systems_built</span>: <span class="text-tertiary-fixed">24</span>
+<span class="text-secondary-fixed-dim">github_stars</span>: <span class="text-tertiary-fixed">"1.4k"</span>
+<span class="text-outline-variant">---</span>
+<span class="text-primary font-semibold"># Hey, I'm Girish Khanna 👋</span>
+<span class="text-on-surface-variant font-body-md text-[13px]">Designing resilient generative AI workflows, distributed</span>
+<span class="text-on-surface-variant font-body-md text-[13px]">infrastructure, and high-performance frontend runtimes.</span>
+<span class="text-primary font-semibold">## Featured Architecture Highlights</span>
+<span class="text-secondary-fixed-dim">&lt;ProjectPreview</span>
+<span class="text-secondary">id</span>=<span class="text-tertiary">"ai-agent-studio"</span>
+<span class="text-secondary">status</span>=<span class="text-tertiary">"Production • 14k MAU"</span>
+<span class="text-secondary">latency</span>=<span class="text-tertiary">"&lt; 380ms TTFT"</span>
+<span class="text-secondary">stack</span>={[<span class="text-primary">"Next.js"</span>, <span class="text-primary">"FastAPI"</span>, <span class="text-primary">"vLLM"</span>, <span class="text-primary">"WebSockets"</span>]}
+<span class="text-secondary-fixed-dim">/&gt;</span>
+<span class="text-secondary-fixed-dim">&lt;ProjectPreview</span>
+<span class="text-secondary">id</span>=<span class="text-tertiary">"cloud-mesh"</span>
+<span class="text-secondary">status</span>=<span class="text-tertiary">"Open Source • 850★"</span>
+<span class="text-secondary">throughput</span>=<span class="text-tertiary">"1.2M req/sec"</span>
+<span class="text-secondary">stack</span>={[<span class="text-primary">"Go"</span>, <span class="text-primary">"eBPF"</span>, <span class="text-primary">"gRPC"</span>, <span class="text-primary">"K8s"</span>]}
+<span class="text-secondary-fixed-dim">/&gt;</span>
+<span class="text-secondary-fixed-dim">&lt;ProjectPreview</span>
+<span class="text-secondary">id</span>=<span class="text-tertiary">"realtime-canvas"</span>
+<span class="text-secondary">status</span>=<span class="text-tertiary">"Demo Live • 60 FPS"</span>
+<span class="text-secondary">stack</span>={[<span class="text-primary">"WebGL"</span>, <span class="text-primary">"TypeScript"</span>, <span class="text-primary">"Yjs"</span>, <span class="text-primary">"WebRTC"</span>]}
+<span class="text-secondary-fixed-dim">/&gt;</span>
+<span class="text-primary font-semibold">## Core Technology Stack Matrix</span>
+<span class="text-outline-variant">json</span>
+<span class="text-secondary">"languages"</span>: [<span class="text-tertiary">"TypeScript"</span>, <span class="text-tertiary">"Go"</span>, <span class="text-tertiary">"Python"</span>, <span class="text-tertiary">"Rust"</span>]
+<span class="text-outline-variant"></span>
+</div>
+</div>
+<!-- CENTER/RIGHT PANE: Interactive MDX Live Preview (Col 6-11) -->
+<div class="xl:col-span-6 bg-surface-container-lowest p-space-lg overflow-y-auto space-y-space-xl">
+<!-- Preview Header Ribbon -->
+<div class="flex items-center justify-between px-space-md py-space-xs rounded bg-surface-container-low text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>MDX Compiled Successfully • Vite HMR Active</span>
+</div>
+<div class="flex items-center gap-2 font-code-md text-[11px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-secondary">Preview Mode</span>
+<span class="text-outline">60 FPS</span>
+</div>
+</div>
+<!-- HERO PROFILE CARD -->
+<div class="relative rounded-xl bg-surface-container p-space-xl shadow-xl overflow-hidden">
+<!-- Ambient subtle glow circle -->
+<div class="absolute -right-16 -top-16 w-56 h-56 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-lg justify-between">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-2 px-space-sm py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+              Available for Full-Stack &amp; AI Roles
+            </div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Girish Khanna</h1>
+<p class="font-headline-sm text-headline-sm text-primary">Staff Full-Stack &amp; Generative AI Systems Architect</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+              Specialized in building end-to-end autonomous agent fabrics, high-throughput Go microservices, and reactive real-time interfaces. Bridging raw infrastructure with intuitive frontend execution.
+            </p>
+</div>
+<!-- Avatar Image Placeholder with prompt -->
+<div class="relative shrink-0">
+<img class="w-24 h-24 rounded-full object-cover shadow-lg ring-2 ring-primary/40" data-alt="A cinematic studio portrait of Girish Khanna, an Indian software engineer in his late 20s wearing modern minimalist dark technical attire, soft violet and cyan backlighting, hyper-detailed, clean tech aesthetic, soft ambient shadow, dark modern developer tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2sj_nTcP6Od7zlsw504rOnps1kjvuw7CXF3SBrR084CaiUrYJ_9OeUoki45RXVwhznRDK018djdwOU_HkAA2jr0OSUZLOe-MgoUOI2e4p3nfyVCnc11AEBRSrJeTgu8sThMo_SKUlExa_Xe4pCWqqciZKoWvMfgkCztY5fg_QR0n9LIzq6xBNl-KqJdx3JQnykBV0Obp64qBPaNHlYF67HmA-XhhRo5FSTUOJT_1Cm8hMZ59GHZCIBBaWJlwZUQ"/>
+<div class="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center">
+<span class="w-3.5 h-3.5 rounded-full bg-tertiary"></span>
+</div>
+</div>
+</div>
+<!-- Metric Badges Strip -->
+<div class="grid grid-cols-3 gap-space-md mt-space-lg pt-space-md">
+<div class="p-space-sm rounded bg-surface-container-high flex flex-col">
+<span class="font-code-md text-[11px] text-on-surface-variant uppercase tracking-wider">Experience</span>
+<span class="font-headline-md text-headline-md text-on-surface">7+ <span class="font-body-md text-body-md text-secondary">Years</span></span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-high flex flex-col">
+<span class="font-code-md text-[11px] text-on-surface-variant uppercase tracking-wider">Prod Systems</span>
+<span class="font-headline-md text-headline-md text-primary">24 <span class="font-body-md text-body-md text-on-surface-variant">Deployed</span></span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-high flex flex-col">
+<span class="font-code-md text-[11px] text-on-surface-variant uppercase tracking-wider">OSS Recognition</span>
+<span class="font-headline-md text-headline-md text-tertiary">1.4k★ <span class="font-body-md text-body-md text-on-surface-variant">Stars</span></span>
+</div>
+</div>
+<!-- Call to Actions -->
+<div class="flex flex-wrap items-center gap-space-sm mt-space-lg">
+<a class="px-space-md py-2 rounded bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center gap-1.5 shadow-md" href="#contact">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Schedule Intro Call</span>
+</a>
+<a class="px-space-md py-2 rounded bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors flex items-center gap-1.5" href="#projects">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span>Explore Architecture</span>
+</a>
+<div class="flex items-center gap-1 ml-auto">
+<a class="w-8 h-8 rounded flex items-center justify-center bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" target="_blank" title="GitHub Profile">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+</a>
+<a class="w-8 h-8 rounded flex items-center justify-center bg-surface-container-high text-on-surface-variant hover:text-secondary transition-colors" href="https://linkedin.com" target="_blank" title="LinkedIn Profile">
+<span class="material-symbols-outlined text-[18px]">hub</span>
+</a>
+<a class="w-8 h-8 rounded flex items-center justify-center bg-surface-container-high text-on-surface-variant hover:text-tertiary transition-colors" href="mailto:girish.khanna.dev@gmail.com" title="Send Email">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</a>
+</div>
+</div>
+</div>
+<!-- FEATURED PROJECTS SHOWCASE (Live MDX Components) -->
+<div class="space-y-space-md" id="projects">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">layers</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Architectural Works &amp; Systems</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Production Showcase Files</span>
+</div>
+<!-- Project 1: AI Agent Studio -->
+<div class="group rounded-xl bg-surface-container p-space-lg transition-all duration-300 hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row gap-space-lg">
+<!-- Project Image Thumbnail -->
+<div class="w-full md:w-44 h-32 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dark-themed high-tech UI dashboard visualization of an AI agent workflow graph with connected neural nodes glowing in purple and turquoise, execution flow lines, telemetry charts, and dark obsidian glass cards in a cinematic perspective" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIUBA-6NBOmqeBJrRr_8x99CitSeOsZSAnjmGlq_KXHR5r0SVzc48E8FoAvpO572vRDe3IO6MyBoO1Lk1U2zuMOlsKwv7BRUWcybFduoZJBUyROZ4GAK1Xr1DHLh9gu4PRHRSBdmpNvoYLycxX_pmGl0-8aH80JNI5Wo36DOLlWfWn_WOaPR2z3IAMdtzEbeCvFNgUIFFa7mFwAQiLxUGiLyQXDp8iIS1yHU5PkfFDaziRsXEdCV5xNNh7GzGTUA"/>
+<div class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur font-label-sm text-[10px] text-tertiary">
+                ACTIVE
+              </div>
+</div>
+<!-- Project Details -->
+<div class="flex-1 space-y-space-xs">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                  AI Agent Studio
+                </h3>
+<span class="px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm">
+                  Production • 14k MAU
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Autonomous multi-agent orchestration fabric featuring directed acyclic graph (DAG) execution, sub-second vector context retrieval, and real-time token streaming with local failovers.
+              </p>
+<!-- Technical Chips -->
+<div class="flex flex-wrap items-center gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-secondary">TypeScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-primary">FastAPI</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-tertiary">vLLM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-on-surface-variant">WebSockets</span>
+</div>
+<!-- Metrics Row -->
+<div class="flex items-center gap-space-lg pt-space-xs font-code-md text-[11px] text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-tertiary">bolt</span> &lt;380ms TTFT</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">monitoring</span> 99.98% Uptime</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Project 2: Cloud Mesh -->
+<div class="group rounded-xl bg-surface-container p-space-lg transition-all duration-300 hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row gap-space-lg">
+<!-- Project Image Thumbnail -->
+<div class="w-full md:w-44 h-32 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A 3D network topology visualization with glowing cyan and blue data streams flowing between distributed kubernetes microservice nodes in a dark server room setting, isometric perspective, high precision enterprise infrastructure visual" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlcSdBQBvKprF8jxB7Y0Trhp4zBSQrxuE6ZzNmwd9CoW01f-v314Og4YX7HsIoYPK59pmSyzyohuE0gxAv1JqdcAlP-G0JHOxIfMLjuXOV7IOolEy1QYBZbR96aq-MsUB1hKe9gRZFbkLXZr9FSr32HCMyN7dAC7XFFEYGFQOC2KNXmNNlEfmTj6xpzmq-TlUyPQhx4xLBL8RWHvybQg-_qFQG9vuMvJxb_VwYKvxjPUcAVLXkUYRNty9Hfxyw0A"/>
+<div class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur font-label-sm text-[10px] text-secondary">
+                OSS
+              </div>
+</div>
+<!-- Project Details -->
+<div class="flex-1 space-y-space-xs">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+                  Cloud Mesh
+                </h3>
+<span class="px-2 py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm">
+                  Open Source • 850★
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Zero-trust decentralized service mesh written in Go. Leverages eBPF kernel bypass for ultra-low latency packet filtering, encrypted mTLS tunnels, and automated canary deployments.
+              </p>
+<!-- Technical Chips -->
+<div class="flex flex-wrap items-center gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-secondary-fixed-dim">Go</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-secondary">eBPF</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-primary">Kubernetes</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-tertiary">gRPC</span>
+</div>
+<!-- Metrics Row -->
+<div class="flex items-center gap-space-lg pt-space-xs font-code-md text-[11px] text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">speed</span> 1.2M req/sec</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">security</span> mTLS 1.3 Strict</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Project 3: Realtime Canvas -->
+<div class="group rounded-xl bg-surface-container p-space-lg transition-all duration-300 hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row gap-space-lg">
+<!-- Project Image Thumbnail -->
+<div class="w-full md:w-44 h-32 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An infinite interactive whiteboarding canvas application showcasing multi-cursor collaboration with colorful named tags, mathematical diagrams, vector wireframes and procedural geometric shapes on an obsidian dark grid background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUe0SzmGebG-1p974MK0FbUrhTS8pfgoZ0cXHvKantFyagYKBohqD1YG83nUtE17s7DvpBpTGlbFCCo04HPfUh__m3FmXblZvQM07xohKSiXX0H7k2Tqmo0OyLiPPKgtzoXDA3mw-3L45JzJwZD4Jb2dpsf6-IzkOduk7XzdjmZgK-UNcJfXLksTUKAFfOXU8kD_sze76-DBSuQsdACYqUkBtR3GnBngC3j27g7feIaBGH6L2yrnRI6wBCsp0QbA"/>
+<div class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur font-label-sm text-[10px] text-primary">
+                CANVAS
+              </div>
+</div>
+<!-- Project Details -->
+<div class="flex-1 space-y-space-xs">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                  Realtime Canvas
+                </h3>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+                  Demo Live • 60 FPS
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Infinite multiplayer canvas powered by WebGL hardware shaders and Conflict-free Replicated Data Types (CRDTs). Sub-16ms collaborative syncing via WebRTC mesh with offline persistence.
+              </p>
+<!-- Technical Chips -->
+<div class="flex flex-wrap items-center gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-secondary">WebGL</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-tertiary">Yjs (CRDT)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-primary">WebRTC</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-code-md text-[11px] text-on-surface-variant">React 18</span>
+</div>
+<!-- Metrics Row -->
+<div class="flex items-center gap-space-lg pt-space-xs font-code-md text-[11px] text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-tertiary">refresh</span> 60 FPS Lock</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">group</span> 250 Concurrent/Room</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SKILLS & TECH STACK MATRIX -->
+<div class="rounded-xl bg-surface-container p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">terminal</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Skills &amp; Technology Stack</h2>
+</div>
+<span class="font-code-md text-[11px] text-on-surface-variant">skills.config.ts</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Languages & Runtimes -->
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface font-code-md text-code-md">
+<span class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">code</span> Languages
+              </span>
+<span class="text-on-surface-variant text-[11px]">Primary Tools</span>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary">TypeScript (ESNext)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-tertiary">Go 1.22</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-primary">Python 3.12</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary-fixed">Rust (Async)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">SQL</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">Bash</span>
+</div>
+</div>
+<!-- AI & Large Language Models -->
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface font-code-md text-code-md">
+<span class="flex items-center gap-1.5 text-tertiary">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span> Generative AI
+              </span>
+<span class="text-on-surface-variant text-[11px]">Orchestration</span>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-tertiary">LangChain</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-tertiary-fixed">LlamaIndex</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-primary">vLLM Inference</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary">Pinecone</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary-fixed">Qdrant</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">PyTorch</span>
+</div>
+</div>
+<!-- Frontend Architecture -->
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface font-code-md text-code-md">
+<span class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">devices</span> Frontend Core
+              </span>
+<span class="text-on-surface-variant text-[11px]">Interactive UI</span>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary">Next.js 14 App Router</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-primary">React Server Components</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary-fixed">Tailwind CSS</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-tertiary">Three.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">Framer Motion</span>
+</div>
+</div>
+<!-- Distributed Infra & Cloud -->
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface font-code-md text-code-md">
+<span class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">cloud</span> Cloud &amp; Systems
+              </span>
+<span class="text-on-surface-variant text-[11px]">High Availability</span>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-primary">Kubernetes</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary">Docker</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-tertiary">AWS (ECS, S3, IAM)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-secondary-fixed">Cloudflare Workers</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">Redis Pub/Sub</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-[11px] text-on-surface-variant">Kafka</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT-HAND HIGH-FIDELITY MINIMAP (Col 12) -->
+<div class="hidden xl:flex xl:col-span-1 bg-surface-container-lowest flex-col relative select-none overflow-hidden">
+<!-- Minimap Scrubber Box -->
+<div class="absolute top-2 left-1 right-1 h-36 bg-surface-bright/20 rounded shadow-[0_0_8px_rgba(167,139,250,0.15)] pointer-events-none"></div>
+<!-- Synthesized code line micro-traces -->
+<div class="p-1 space-y-1 opacity-60">
+<div class="h-0.5 w-10 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-8 bg-secondary rounded"></div>
+<div class="h-0.5 w-12 bg-tertiary rounded"></div>
+<div class="h-0.5 w-7 bg-tertiary rounded"></div>
+<div class="h-0.5 w-11 bg-primary rounded"></div>
+<div class="h-0.5 w-5 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-9 bg-primary-fixed-dim rounded"></div>
+<div class="h-0.5 w-10 bg-primary-fixed-dim rounded"></div>
+<div class="h-0.5 w-8 bg-secondary rounded"></div>
+<div class="h-0.5 w-6 bg-tertiary rounded"></div>
+<div class="h-0.5 w-12 bg-primary rounded"></div>
+<div class="h-0.5 w-10 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-4 bg-transparent"></div>
+<div class="h-0.5 w-11 bg-secondary rounded"></div>
+<div class="h-0.5 w-8 bg-secondary rounded"></div>
+<div class="h-0.5 w-10 bg-tertiary rounded"></div>
+<div class="h-0.5 w-9 bg-primary rounded"></div>
+<div class="h-0.5 w-7 bg-tertiary rounded"></div>
+<div class="h-0.5 w-11 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-6 bg-primary rounded"></div>
+<div class="h-0.5 w-8 bg-secondary rounded"></div>
+<div class="h-0.5 w-5 bg-tertiary rounded"></div>
+<div class="h-0.5 w-11 bg-secondary-fixed rounded"></div>
+<div class="h-0.5 w-9 bg-primary-fixed-dim rounded"></div>
+<div class="h-0.5 w-4 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-10 bg-primary rounded"></div>
+<div class="h-0.5 w-8 bg-tertiary rounded"></div>
+<div class="h-0.5 w-12 bg-secondary rounded"></div>
+<div class="h-0.5 w-7 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-9 bg-secondary rounded"></div>
+<div class="h-0.5 w-11 bg-tertiary rounded"></div>
+<div class="h-0.5 w-5 bg-primary rounded"></div>
+<div class="h-0.5 w-8 bg-secondary rounded"></div>
+<div class="h-0.5 w-10 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-6 bg-primary rounded"></div>
+<div class="h-0.5 w-11 bg-secondary rounded"></div>
+<div class="h-0.5 w-7 bg-tertiary rounded"></div>
+<div class="h-0.5 w-9 bg-primary rounded"></div>
+<div class="h-0.5 w-12 bg-outline-variant rounded"></div>
+<div class="h-0.5 w-4 bg-secondary rounded"></div>
+<div class="h-0.5 w-8 bg-tertiary rounded"></div>
+<div class="h-0.5 w-10 bg-primary rounded"></div>
+</div>
+</div>
+</div>
+<!-- BOTTOM INTEGRATED TERMINAL DOCK -->
+<div class="w-full bg-surface-container-lowest flex flex-col shadow-2xl">
+<!-- Terminal Header & Tabs -->
+<div class="h-8 px-space-md flex items-center justify-between bg-surface-container-low select-none">
+<div class="flex items-center gap-space-md h-full">
+<!-- Tab: TERMINAL (Active) -->
+<div class="flex items-center gap-1.5 h-full px-space-xs text-primary font-label-md text-label-md cursor-pointer relative font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>TERMINAL</span>
+<div class="absolute bottom-0 left-0 right-0 h-0.5 bg-primary"></div>
+</div>
+<!-- Tab: OUTPUT -->
+<div class="flex items-center gap-1.5 h-full px-space-xs text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer transition-colors">
+<span>OUTPUT</span>
+</div>
+<!-- Tab: DEBUG CONSOLE -->
+<div class="flex items-center gap-1.5 h-full px-space-xs text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer transition-colors">
+<span>DEBUG CONSOLE</span>
+</div>
+<!-- Tab: PORTS -->
+<div class="flex items-center gap-1.5 h-full px-space-xs text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer transition-colors">
+<span>PORTS</span>
+<span class="px-1 rounded bg-surface-container text-tertiary font-label-sm text-[10px]">1</span>
+</div>
+<!-- Tab: CURSOR AI -->
+<div class="flex items-center gap-1.5 h-full px-space-xs text-on-surface-variant hover:text-primary font-label-md text-label-md cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-[14px] text-primary">auto_awesome</span>
+<span>CURSOR AI</span>
+</div>
+</div>
+<!-- Right Panel Controls -->
+<div class="flex items-center gap-1 text-on-surface-variant">
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="New Terminal (zsh)">
+<span class="material-symbols-outlined text-[15px]">add</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Split Terminal">
+<span class="material-symbols-outlined text-[15px]">vertical_split</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Kill Terminal">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Maximize Panel Size">
+<span class="material-symbols-outlined text-[15px]">expand_less</span>
+</button>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container hover:text-on-surface transition-colors" title="Close Panel">
+<span class="material-symbols-outlined text-[15px]">close</span>
+</button>
+</div>
+</div>
+<!-- Terminal Content Area -->
+<div class="p-space-md font-code-md text-[13px] leading-5 text-on-surface space-y-space-xs select-text">
+<!-- System Message -->
+<div class="text-on-surface-variant flex items-center gap-2">
+<span class="text-tertiary">●</span>
+<span>Girish OS v3.2.0 (x86_64-apple-darwin23.4.0) — Node v20.11.0 — zsh 5.9</span>
+</div>
+<!-- Executed Command -->
+<div class="flex items-center gap-2 text-on-surface">
+<span class="text-tertiary font-semibold">girish@portfolio:~$</span>
+<span class="text-on-surface">cat status.txt</span>
+</div>
+<!-- Output Box -->
+<div class="p-space-sm rounded bg-surface-container-low space-y-0.5 text-on-surface-variant max-w-3xl">
+<div><span class="text-secondary font-medium">STATUS:</span> <span class="text-tertiary">🟢 Available for Staff / Senior Full-Stack &amp; AI Systems Roles</span></div>
+<div><span class="text-secondary font-medium">CURRENT FOCUS:</span> Autonomous multi-agent swarms, low-latency LLM inference pipelines, and distributed state</div>
+<div><span class="text-secondary font-medium">CONTACT:</span> <a class="text-primary hover:underline" href="mailto:girish.khanna.dev@gmail.com">girish.khanna.dev@gmail.com</a> | <a class="text-on-surface hover:text-primary" href="https://github.com">github.com/girishkhanna</a> | <span class="text-secondary-fixed">@girish_dev</span></div>
+</div>
+<!-- Quick Interactive Shortcut Command Pills -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-outline-variant mr-1">RUN QUICK ACTIONS:</span>
+<button class="px-2 py-0.5 rounded bg-surface-container text-secondary font-code-md text-[11px] hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-1" onclick="simulateCommand('./view-projects.sh')">
+<span class="material-symbols-outlined text-[12px]">play_arrow</span> ./view-projects.sh
+        </button>
+<button class="px-2 py-0.5 rounded bg-surface-container text-tertiary font-code-md text-[11px] hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-1" onclick="simulateCommand('cat skills.json')">
+<span class="material-symbols-outlined text-[12px]">terminal</span> cat skills.json
+        </button>
+<button class="px-2 py-0.5 rounded bg-surface-container text-primary font-code-md text-[11px] hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-1" onclick="simulateCommand('npm run contact')">
+<span class="material-symbols-outlined text-[12px]">send</span> npm run contact
+        </button>
+<button class="px-2 py-0.5 rounded bg-surface-container text-secondary-fixed font-code-md text-[11px] hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-1" onclick="simulateCommand('curl -O resume.pdf')">
+<span class="material-symbols-outlined text-[12px]">download</span> download-resume.sh
+        </button>
+</div>
+<!-- Active Interactive Input Prompt -->
+<div class="flex items-center gap-2 pt-space-xs text-on-surface">
+<span class="text-tertiary font-semibold">girish@portfolio:~$</span>
+<span class="text-primary font-medium" id="terminal-input"></span>
+<span class="w-2 h-4 bg-primary inline-block animate-pulse"></span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function simulateCommand(cmd) {
+    const inputEl = document.getElementById('terminal-input');
+    if (!inputEl) return;
+    inputEl.textContent = '';
+    let i = 0;
+    const interval = setInterval(() => {
+      if (i < cmd.length) {
+        inputEl.textContent += cmd.charAt(i);
+        i++;
+      } else {
+        clearInterval(interval);
+        setTimeout(() => {
+          if (cmd.includes('resume')) {
+            alert('Initiating Girish Khanna Resume PDF download...');
+          } else if (cmd.includes('contact')) {
+            const email = 'girish.khanna.dev@gmail.com';
+            window.location.href = 'mailto:' + email + '?subject=Intro:%20Staff%20Engineer%20Opportunity';
+          } else if (cmd.includes('projects')) {
+            const projSec = document.getElementById('projects');
+            if (projSec) projSec.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 300);
+      }
+    }, 35);
+  }
+</script></main></div><footer class="fixed bottom-0 left-0 right-0 h-6 bg-surface-container-low z-50 flex items-center justify-between px-space-sm text-on-surface-variant font-label-sm text-label-sm select-none"><div class="flex items-center gap-space-md"><div class="flex items-center gap-1 hover:text-on-surface cursor-pointer"><span class="material-symbols-outlined text-[14px]">fork_right</span><span>main*</span></div><div class="flex items-center gap-1 hover:text-on-surface cursor-pointer"><span class="material-symbols-outlined text-[14px]">sync</span></div><div class="flex items-center gap-1 hover:text-on-surface cursor-pointer"><span class="material-symbols-outlined text-[14px]">cancel</span><span>0</span><span class="material-symbols-outlined text-[14px] ml-1">warning</span><span>0</span></div><div class="flex items-center gap-1 hover:text-on-surface cursor-pointer"><span class="material-symbols-outlined text-[14px] text-tertiary">radio_button_checked</span><span>Port: 3000 (Live)</span></div></div><div class="flex items-center gap-space-md"><span class="hover:text-on-surface cursor-pointer">Spaces: 2</span><span class="hover:text-on-surface cursor-pointer">UTF-8</span><span class="hover:text-on-surface cursor-pointer">LF</span><span class="hover:text-on-surface cursor-pointer">TypeScript React / MDX</span><div class="flex items-center gap-0.5 hover:text-on-surface cursor-pointer"><span class="material-symbols-outlined text-[14px] text-tertiary">check</span><span>Prettier</span></div><div class="flex items-center gap-1 text-primary cursor-pointer"><span class="material-symbols-outlined text-[14px]">auto_awesome</span><span>Cursor: Ready</span></div></div></footer></body></html>

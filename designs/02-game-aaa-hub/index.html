@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Chivo:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline-variant":"#5b403f","surface-container":"#1e2024","tertiary-fixed-dim":"#00dbe9","surface":"#111318","error":"#ffb4ab","primary-fixed":"#ffdad9","on-error-container":"#ffdad6","on-secondary-container":"#b8b5ae","on-tertiary-container":"#002f33","background":"#111318","inverse-primary":"#bd0c2d","on-tertiary":"#00363a","on-secondary-fixed-variant":"#484742","on-secondary-fixed":"#1c1c18","inverse-on-surface":"#2f3035","surface-variant":"#333539","secondary-container":"#484742","primary":"#ffb3b2","surface-tint":"#ffb3b2","on-primary-fixed":"#410008","secondary":"#cac6bf","secondary-fixed-dim":"#cac6bf","tertiary-container":"#00a0aa","surface-container-lowest":"#0c0e12","outline":"#ab8887","on-background":"#e2e2e8","on-primary-container":"#5b000f","on-secondary":"#31302c","on-error":"#690005","on-primary":"#680013","secondary-fixed":"#e6e2db","on-tertiary-fixed-variant":"#004f54","on-primary-fixed-variant":"#92001f","on-surface-variant":"#e4bdbc","primary-fixed-dim":"#ffb3b2","surface-bright":"#37393e","on-tertiary-fixed":"#002022","surface-container-highest":"#333539","inverse-surface":"#e2e2e8","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","surface-container-low":"#1a1c20","tertiary-fixed":"#7df4ff","surface-container-high":"#282a2e","tertiary":"#00dbe9","primary-container":"#ff525d"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"gutter-mobile":"0.75rem",margin:"3rem","space-xs":"0.25rem","space-md":"1rem",gutter:"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-mobile":"1.25rem"},fontFamily:{"display-hero-mobile":["Bebas Neue"],"display-hero":["Bebas Neue"],"label-md":["JetBrains Mono"],"title-md":["Chivo"],"headline-sm":["Bebas Neue"],"headline-xl-mobile":["Bebas Neue"],"headline-xl":["Bebas Neue"],"label-sm":["JetBrains Mono"],"headline-lg":["Bebas Neue"],"body-lg":["Chivo"],"headline-md":["Bebas Neue"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Bebas Neue"],"body-md":["Chivo"]},fontSize:{"display-hero-mobile":["52px",{lineHeight:"54px",letterSpacing:"0.04em",fontWeight:"400"}],"display-hero":["96px",{lineHeight:"96px",letterSpacing:"0.04em",fontWeight:"400"}],"label-md":["11px",{lineHeight:"14px",letterSpacing:"0.1em",fontWeight:"500"}],"title-md":["18px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"700"}],"headline-sm":["24px",{lineHeight:"28px",letterSpacing:"0.02em",fontWeight:"400"}],"headline-xl-mobile":["40px",{lineHeight:"42px",letterSpacing:"0.03em",fontWeight:"400"}],"headline-xl":["64px",{lineHeight:"64px",letterSpacing:"0.03em",fontWeight:"400"}],"label-sm":["9px",{lineHeight:"12px",letterSpacing:"0.12em",fontWeight:"500"}],"headline-lg":["44px",{lineHeight:"46px",letterSpacing:"0.03em",fontWeight:"400"}],"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-md":["32px",{lineHeight:"36px",letterSpacing:"0.02em",fontWeight:"400"}],"label-lg":["13px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"600"}],"headline-lg-mobile":["30px",{lineHeight:"34px",letterSpacing:"0.03em",fontWeight:"400"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-16 w-full px-gutter flex items-center justify-between"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-2 h-2 bg-primary-container animate-pulse"></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">OPERATOR: GIRISH KHANNA</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">RANK: LEAD ARCHITECT // SPEC-OPS</span></div></div><div class="hidden xl:flex items-center gap-space-md pl-space-md"><div class="flex items-center gap-space-xs px-space-sm py-0.5 bg-surface-container-low"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span><span class="font-label-sm text-label-sm text-tertiary tracking-widest uppercase">ONLINE // SYNCED</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">PING</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-widest">12MS</span></div></div></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="text-on-surface font-label-md text-label-md bg-surface-container-high px-space-sm py-1"><a aria-current="page" class="tracking-widest uppercase transition-colors text-on-surface font-label-md text-label-md bg-surface-container-high px-space-sm py-1" data-path="overview" href="#">OVERVIEW</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors px-space-sm py-1" data-path="tactical-menu" href="#">DEPLOYMENTS</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors px-space-sm py-1" data-path="armory-telemetry" href="#">ARMORY</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors px-space-sm py-1" data-path="dossier-records" href="#">DOSSIER</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors px-space-sm py-1" data-path="system-diagnostics" href="#">SYS_TELEMETRY</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-low"><span class="material-symbols-outlined text-primary text-[14px]">military_tech</span><span class="font-label-sm text-label-sm text-secondary uppercase">TROPHIES</span><span class="font-label-sm text-label-sm text-on-surface font-bold">24</span></div><button class="flex items-center justify-center p-1.5 text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[18px]">volume_up</span></button><div class="hidden md:flex items-center px-space-sm py-1 bg-surface-container-low"><span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">23:42 UTC</span></div><div class="flex items-center gap-space-xs pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full relative overflow-hidden select-none">
+<!-- ATMOSPHERIC AMBIENT GLOW & TACTICAL GRID SCRIM -->
+<div class="pointer-events-none absolute inset-0 z-0 opacity-40">
+<div class="absolute -top-32 right-1/4 w-[750px] h-[750px] rounded-full bg-primary-container/15 blur-[140px]"></div>
+<div class="absolute top-1/2 left-1/3 w-[500px] h-[500px] rounded-full bg-tertiary/10 blur-[130px]"></div>
+<div class="absolute -bottom-24 right-10 w-[600px] h-[600px] rounded-full bg-primary-container/10 blur-[160px]"></div>
+</div>
+<!-- TACTICAL VIEWPORT FRAME TELEMETRY -->
+<div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-surface-variant/40 to-transparent z-10"></div>
+<div class="pointer-events-none absolute left-6 top-8 hidden 2xl:flex flex-col gap-1 z-20">
+<span class="font-label-sm text-label-sm text-outline tracking-[0.25em]">SYS_COORDINATES: 44.921 // -93.310</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-[0.2em]">FOV: 104° VERTICAL // 120 FPS LOCK</span>
+</div>
+<div class="pointer-events-none absolute right-8 top-8 hidden 2xl:flex items-center gap-space-sm z-20">
+<span class="w-1 h-1 bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary tracking-[0.2em] uppercase">DIRECTX_12 // VULKAN EXT ACTIVE</span>
+</div>
+<!-- MAIN DUAL-STAGE INTERFACE WRAPPER -->
+<div class="relative z-10 px-margin-mobile md:px-gutter lg:px-margin pt-space-lg pb-space-xl flex flex-col gap-space-xl">
+<!-- TOP STAGE: TACTICAL NAV + HERO SHOWCASE (SPLIT BENTO) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-start">
+<!-- LEFT COLUMN: VERTICAL TACTICAL CONTROLLER MENU (PS5 / VALORANT ANCHOR) -->
+<aside class="lg:col-span-3 flex flex-col justify-between h-full space-y-space-xl">
+<div class="flex flex-col space-y-space-md">
+<!-- SECTION IDENTIFIER -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 bg-primary-container rotate-45"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em]">DIRECTIVE SELECT</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest">[D-PAD]</span>
+</div>
+<!-- NAV TACTICAL STACK -->
+<nav class="flex flex-col space-y-space-xs" id="tactical-menu">
+<!-- 01 CAMPAIGN (ACTIVE) -->
+<button class="tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-high/90 shadow-lg text-on-surface" data-target="0">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container shadow-[0_0_12px_rgba(255,82,93,0.8)]"></div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-primary-container font-bold tracking-widest group-hover:text-primary-container transition-colors">01</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface group-hover:text-on-surface">CAMPAIGN</span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest -mt-1">FEATURED ARCHITECTURE</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-container text-[18px]">keyboard_double_arrow_right</span>
+</button>
+<!-- 02 LOADOUT -->
+<button class="tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-lowest/50 hover:bg-surface-container-high/60 text-secondary hover:text-on-surface" data-target="1">
+<div class="absolute left-0 top-0 bottom-0 w-0 group-hover:w-1 bg-tertiary transition-all duration-150"></div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-outline tracking-widest group-hover:text-tertiary transition-colors">02</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm uppercase tracking-wider text-secondary group-hover:text-on-surface">LOADOUT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest -mt-1">TECH STACK &amp; INFRA</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-[18px] opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+</button>
+<!-- 03 TROPHIES -->
+<button class="tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-lowest/50 hover:bg-surface-container-high/60 text-secondary hover:text-on-surface" data-target="2">
+<div class="absolute left-0 top-0 bottom-0 w-0 group-hover:w-1 bg-secondary transition-all duration-150"></div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-outline tracking-widest group-hover:text-secondary-fixed transition-colors">03</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm uppercase tracking-wider text-secondary group-hover:text-on-surface">TROPHIES</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest -mt-1">CAREER ACCOLADES</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-[18px] opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+</button>
+<!-- 04 CO-OP -->
+<button class="tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-lowest/50 hover:bg-surface-container-high/60 text-secondary hover:text-on-surface" data-target="3">
+<div class="absolute left-0 top-0 bottom-0 w-0 group-hover:w-1 bg-primary-container transition-all duration-150"></div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-outline tracking-widest group-hover:text-primary transition-colors">04</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm uppercase tracking-wider text-secondary group-hover:text-on-surface">CO-OP DISPATCH</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest -mt-1">DIRECT COMM LINK</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-[18px] opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+</button>
+</nav>
+</div>
+<!-- OPERATOR FOOTNOTE TELEMETRY PANEL -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-xs relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest">SPEC-OPS DOSSIER</span>
+<div class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary">SECURE</span>
+</div>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface tracking-wide mt-1">GIRISH KHANNA</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">
+            VER 4.2.0 // CLEARANCE: LEVEL 5<br/>
+            ROLE: LEAD PRINCIPAL ARCHITECT<br/>
+            SECTOR: DISTRIBUTED SYSTEMS &amp; REALTIME UI
+          </p>
+<div class="pt-2 flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>GRID POS: #09-ALPHA</span>
+<span class="text-tertiary font-bold">READY</span>
+</div>
+</div>
+</aside>
+<!-- CENTER-RIGHT: CINEMATIC FULL-BLEED ACTIVE MISSION SHOWCASE -->
+<section class="lg:col-span-9 relative bg-surface-container-lowest overflow-hidden flex flex-col justify-end min-h-[520px] p-space-lg lg:p-space-xl shadow-2xl">
+<!-- BACKGROUND ARTWORK WITH CINEMATIC LIGHTING & SCRIM -->
+<div class="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700 transform scale-100" data-alt="High-tech futuristic command center dashboard with holographic AI node graphs, glowing crimson and cyan spatial interfaces, volumetric neon reflections, dark cinematic studio atmosphere, highly polished AAA game concept art." id="mission-backdrop" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAddEJqK6woeZcLO_PgwttJPY7u1Yz_O34UuZsXE3oPP_Mtki9Rw3Tl1Wdn4s8EH2_-0sUOPwRGHEah2HZVddXpVTeK25XaNt7jotPaQE_BJTforasOwo2_HBwP0xuVufPP51_KdJPiKnRnnKY3j8b1dTXmkjXImGQrwF4JHpnSlJ_H2cryToKfGzAw5Fq2KF3OM_4JMIPPrF3RKEP5ytDQ0pLwL0dmWFou3PLQjoF2aU-Qsxg63VxzD4BCucFDhw')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest/90 via-surface-container-lowest/40 to-transparent"></div>
+</div>
+<!-- AMBIENT TOP TELEMETRY STRIP -->
+<div class="relative z-10 flex flex-wrap items-center justify-between gap-space-md mb-auto pb-space-lg">
+<div class="flex items-center gap-space-sm bg-surface-container-high/80 px-space-md py-1 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary-container font-bold tracking-[0.2em] uppercase" id="mission-number-tag">OPERATIONAL DEPLOYMENT // MISSION 01</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container-low/70 px-space-sm py-1 backdrop-blur-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase">CODEBASE_INTEGRITY</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold tracking-widest">99.88%</span>
+</div>
+<div class="hidden sm:flex items-center gap-space-xs bg-surface-container-low/70 px-space-sm py-1 backdrop-blur-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase">LATENCY</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold tracking-widest">&lt;14MS</span>
+</div>
+</div>
+</div>
+<!-- HERO CONTENT PAYLOAD -->
+<div class="relative z-10 flex flex-col space-y-space-md max-w-4xl">
+<!-- TITLE -->
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-tertiary tracking-[0.25em] uppercase font-bold" id="mission-genre-tag">AUTONOMOUS MULTI-AGENT RUNTIME</span>
+<span class="w-12 h-px bg-tertiary/40"></span>
+</div>
+<h1 class="font-display-hero text-display-hero uppercase tracking-tight text-on-surface leading-none" id="mission-title">
+              AI NEURAL WORKSPACE
+            </h1>
+</div>
+<!-- PUNCHY BRIEFING DESCRIPTION -->
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl leading-relaxed" id="mission-description">
+            Autonomous multi-agent canvas orchestrating real-time LLM inference, vector synthesis, and dynamic frontend scaffolding at sub-50ms latency. Engineered for high-throughput enterprise developer workflows.
+          </p>
+<!-- TACTICAL TECH STACK BADGES -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs" id="mission-stack">
+<span class="font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-high text-on-surface shadow-sm">
+              NEXT.JS 15 (APP ROUTER)
+            </span>
+<span class="font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-high text-on-surface shadow-sm">
+              TYPESCRIPT // STRICT
+            </span>
+<span class="font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-high text-on-surface shadow-sm">
+              LANGGRAPH &amp; VECTOR EMBEDDINGS
+            </span>
+<span class="font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-low text-tertiary">
+              TAILWIND DYNAMIC ENGINE
+            </span>
+</div>
+<!-- ACTIONS AND QUICK TELEMETRY -->
+<div class="flex flex-wrap items-center justify-between gap-space-lg pt-space-md">
+<!-- CALL TO ACTION BUTTONS -->
+<div class="flex flex-wrap items-center gap-space-md">
+<!-- PRIMARY LAUNCH BUTTON (CHAMFERED VALORANT/AAA TACTICAL BUTTON) -->
+<button class="relative group flex items-center gap-space-sm px-space-xl py-space-md bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold tracking-[0.15em] uppercase hover:bg-primary transition-all duration-150 shadow-[0_0_24px_rgba(255,82,93,0.4)] active:scale-95">
+<span class="w-2 h-2 bg-on-primary-container"></span>
+<span>LAUNCH MISSION</span>
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span class="ml-space-sm font-label-sm text-label-sm opacity-70 group-hover:opacity-100">[✕ / ENTER]</span>
+</button>
+<!-- SECONDARY INSPECT BUTTON -->
+<button class="flex items-center gap-space-sm px-space-lg py-space-md bg-surface-container-high/90 hover:bg-surface-bright text-on-surface font-label-lg text-label-lg tracking-[0.12em] uppercase transition-colors shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[18px] text-secondary">open_in_full</span>
+<span>INSPECT BRIEF</span>
+<span class="font-label-sm text-label-sm text-outline">[△]</span>
+</button>
+</div>
+<!-- PERFORMANCE TELEMETRY STRIP -->
+<div class="flex items-center gap-space-lg bg-surface-container-low/80 px-space-md py-space-sm backdrop-blur-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">DEV VELOCITY</span>
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider">+140% SPEEDUP</span>
+</div>
+<div class="w-px h-6 bg-surface-variant"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">DEPLOYMENT</span>
+<span class="font-label-md text-label-md text-tertiary font-bold tracking-wider">GLOBAL EDGE (54 NODES)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT VERTICAL GRAPHICAL DECORATOR -->
+<div class="hidden xl:flex absolute right-6 bottom-8 flex-col items-end gap-1 opacity-60 pointer-events-none">
+<span class="font-label-sm text-label-sm text-outline tracking-[0.3em] [writing-mode:vertical-rl] rotate-180 uppercase">TACTICAL_SYS_DEPLOY_ID::904-ALPHA</span>
+<div class="w-1.5 h-16 bg-primary-container/40 mt-2"></div>
+</div>
+</section>
+</div>
+<!-- BOTTOM STAGE: HORIZONTAL PS5-STYLE MISSION DOCK (INTERACTIVE GAME TILES) -->
+<section class="flex flex-col space-y-space-md mt-space-md">
+<!-- DOCK HEADER & CONSOLE SHORTCUT HINTS -->
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 bg-primary-container"></span>
+<h2 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">
+              MISSION CAROUSEL // DEPLOYED APPARATUS
+            </h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container-high px-space-sm py-0.5">5 ACTIVE RUNTIMES</span>
+</div>
+<!-- DUAL CONSOLE NAVIGATION HINTS -->
+<div class="flex items-center gap-space-md">
+<div class="hidden sm:flex items-center gap-space-xs text-outline font-label-sm text-label-sm">
+<span class="bg-surface-container-high px-1.5 py-0.5 text-on-surface font-bold">[L1 / R1]</span>
+<span class="tracking-widest uppercase">NAVIGATE TILES</span>
+</div>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm">
+<span class="bg-surface-container-high px-1.5 py-0.5 text-on-surface font-bold">[X]</span>
+<span class="tracking-widest uppercase">SELECT DEPLOYMENT</span>
+</div>
+</div>
+</div>
+<!-- HORIZONTAL TILE TRAY (SCROLLABLE & RESPONSIVE GRID) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-md" id="dock-carousel">
+<!-- CARD 1 (ACTIVE DEFAULT) -->
+<div class="mission-dock-card active group relative bg-surface-container cursor-pointer overflow-hidden p-space-md flex flex-col justify-between h-48 transition-all duration-200 shadow-xl" data-index="0">
+<div class="card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-primary-container shadow-[0_0_12px_rgba(255,82,93,1)]"></div>
+<div class="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-40 transition-opacity" data-alt="Abstract network visual with luminous glowing neon crimson nodes and high velocity data streams." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdS7qTDmw8iqb9J8AnmeA0p7MpdZafZxfRNGhKkJvRdhzWRvvgD91GEjfrWHz5oO7LtfKDGgWeYHcBYKqQ6sQQjs8J177fQZmO7PLChBnrppki8fGX3E8UmZvW38TfaAgBgn97NpA7hf5uW1dgv3kzOOLo1stC5tgaQHgXxOZgy_19Q3XN1TWauVqrdVpWKuo8LZwF7E4KmPpDz5_VHWyw257OLNDwfx4EtLp5SucRxJ9-SC079R5Fb7bav_e1jA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container/70 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="card-number font-label-md text-label-md font-bold text-primary-container tracking-widest">01 // CAMPAIGN</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">radio_button_checked</span>
+</div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">AI AGENT ENGINE</span>
+<span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface leading-tight">AI NEURAL WORKSPACE</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Sub-50ms synthesis runtime</span>
+</div>
+</div>
+<!-- CARD 2 -->
+<div class="mission-dock-card group relative bg-surface-container cursor-pointer overflow-hidden p-space-md flex flex-col justify-between h-48 transition-all duration-200 opacity-80 hover:opacity-100 hover:scale-[1.02] shadow-md" data-index="1">
+<div class="card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-transparent group-hover:bg-primary-container transition-colors"></div>
+<div class="absolute inset-0 bg-cover bg-center opacity-20 group-hover:opacity-30 transition-opacity" data-alt="Ultramodern dark trading order book interface with dynamic neon cyan orderflow telemetry and candlestick charts in a clean dark UI." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8sygBveLwud3s0fOWVRShQ2IfcIFaNIWAZatu_gwVFdnjoR3wz10GaAwJ8t-G-OnlHwALgACyMr-nfKB7QTHoQgjOqiRTRv9IauZIfPFtY5Owrbg18w2C-sxTpSRgiGuJC9WgiJ859XyKIDB26vowY99Q4kU4vCWi99j0s_MVfRjwGldh5JJ9pCUJkBeLu5ACyuyKyw1zoOIpQ9Gce_RmMxkAxdtTsR2yLk53iaG-CFmMG1kHREyRdt5yVBgwew')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container/70 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="card-number font-label-md text-label-md text-outline tracking-widest group-hover:text-primary">02 // FINANCIAL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">[60 FPS]</span>
+</div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">HIGH FREQUENCY ALGOS</span>
+<span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface leading-tight">QUANTUM TRADING ENGINE</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Rust matching + WebSocket stream</span>
+</div>
+</div>
+<!-- CARD 3 -->
+<div class="mission-dock-card group relative bg-surface-container cursor-pointer overflow-hidden p-space-md flex flex-col justify-between h-48 transition-all duration-200 opacity-80 hover:opacity-100 hover:scale-[1.02] shadow-md" data-index="2">
+<div class="card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-transparent group-hover:bg-primary-container transition-colors"></div>
+<div class="absolute inset-0 bg-cover bg-center opacity-20 group-hover:opacity-30 transition-opacity" data-alt="Sophisticated 3D wireframe spatial interface with ThreeJS volumetric geometry, dark glassmorphism, and minimal clean lighting accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFDkON7LlLKEq_biV7KyO9VWE6_5bZXn-CvpiL8qYSqFCsA5CRkr_Uak2sFM4FZS023MngJHYTtTTGjDIUqwG3OrHuNhMksYVR8CYRxSgPl4gv16oa21COc5lgzC7E4yckfLsI4NcGbu__J4H1iK-2eTJtsXSV6PRbapgE2oH_RHz6rWjwjTm9sPrSc7HEZJnzNI0iQzikZwSN7t4MZv52mrluCq0070wbecUgy-0QIayfrd01Jo3dkDaJM6fpDA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container/70 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="card-number font-label-md text-label-md text-outline tracking-widest group-hover:text-primary">03 // SPATIAL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">[WEBGL]</span>
+</div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">3D INTERACTIVE OS</span>
+<span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface leading-tight">HYPERION SPATIAL UI</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Three.js shader computing core</span>
+</div>
+</div>
+<!-- CARD 4 -->
+<div class="mission-dock-card group relative bg-surface-container cursor-pointer overflow-hidden p-space-md flex flex-col justify-between h-48 transition-all duration-200 opacity-80 hover:opacity-100 hover:scale-[1.02] shadow-md" data-index="3">
+<div class="card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-transparent group-hover:bg-primary-container transition-colors"></div>
+<div class="absolute inset-0 bg-cover bg-center opacity-20 group-hover:opacity-30 transition-opacity" data-alt="Cryptographic zero knowledge proof visual representation with sleek angular lock vaults, dark metallic titanium elements, and laser security accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMVV6TI6y0UngRGQlyW5UAqCfoYmrzE1nsanRxXL1UkorwpJNnOY5DbAbmYpHbS972zNHt9FD2L0HvQf0uQf_U5ZUKbdiy7yJS9S8TLXJmSWAu3qNrsDFI4QBa-57F4ZX6g6EdRNXqG65PLqmPkXTElV99TbOHz8mAQJd8gFSx1YOLuxPQ_mwpim3HteMvTzhSqDJtzDUT7Hw3H_IuNsWeKOq57my0eAqJ_gkTFE54_OE6Ak04MNDWM9CW9avprQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container/70 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="card-number font-label-md text-label-md text-outline tracking-widest group-hover:text-primary">04 // CIPHER</span>
+<span class="font-label-sm text-label-sm text-tertiary tracking-wider">[ZK-SNARK]</span>
+</div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">PRIVACY PROTOCOL</span>
+<span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface leading-tight">CIPHER SHADOW VAULT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Zero-knowledge decentralized enclave</span>
+</div>
+</div>
+<!-- CARD 5 -->
+<div class="mission-dock-card group relative bg-surface-container cursor-pointer overflow-hidden p-space-md flex flex-col justify-between h-48 transition-all duration-200 opacity-80 hover:opacity-100 hover:scale-[1.02] shadow-md" data-index="4">
+<div class="card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-transparent group-hover:bg-primary-container transition-colors"></div>
+<div class="absolute inset-0 bg-cover bg-center opacity-20 group-hover:opacity-30 transition-opacity" data-alt="Modern modular enterprise design system component blueprint with geometric typography tokens, design tokens compiler graphics, and clean slate obsidian styling." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDg7UaW5pTQoZ1aqQd5lgjnRUle6owEiZK6W05amIC2urLpGj8GH8w25zCLinl-jLHgnM1nwENakTdb1W1p-TqUx5mUjs8Gmm-WolUrRyjOLM-kKaBxi5zx6j_M5o47S_vV1-VARL0AmvaOwGr67m1_b99uSVBe-SoErrmT7dRyCX_4adwpSZtgd6aV8SvpSURsk21ReqfORkecLEBcoqyqkMQOQgng8hIE1-ncrYNhrGb9DKWfOhlGZhQdJXhBlQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container/70 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="card-number font-label-md text-label-md text-outline tracking-widest group-hover:text-primary">05 // PLATFORM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">[CROSS-SYS]</span>
+</div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">CROSS-PLATFORM SDK</span>
+<span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface leading-tight">KINETIC DESIGN SYSTEM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Enterprise automated token compiler</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SYSTEM HARNESS DIAGNOSTIC BAR -->
+<div class="bg-surface-container-low/90 p-space-md flex flex-wrap items-center justify-between gap-space-md mt-space-md shadow-inner">
+<div class="flex items-center gap-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">terminal</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">COMMAND CONSOLE: READY</span>
+</div>
+<div class="hidden md:flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">MEM ALLOC: 428MB // WEBGPU ACTIVE</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-outline tracking-widest uppercase">INPUT MODE: GAMEPAD // KEYBOARD DUAL BIND</span>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container-highest font-label-sm text-label-sm text-secondary">ESC</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest font-label-sm text-label-sm text-secondary">TAB</span>
+<span class="px-1.5 py-0.5 bg-primary-container font-label-sm text-label-sm text-on-primary-container font-bold">ENTER</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initTacticalHub() {
+    // MISSION DATA STORE
+    const missions = [
+      {
+        tag: "OPERATIONAL DEPLOYMENT // MISSION 01",
+        genre: "AUTONOMOUS MULTI-AGENT RUNTIME",
+        title: "AI NEURAL WORKSPACE",
+        description: "Autonomous multi-agent canvas orchestrating real-time LLM inference, vector synthesis, and dynamic frontend scaffolding at sub-50ms latency. Engineered for high-throughput enterprise developer workflows.",
+        stack: [
+          "NEXT.JS 15 (APP ROUTER)",
+          "TYPESCRIPT // STRICT",
+          "LANGGRAPH & VECTOR EMBEDDINGS",
+          "TAILWIND DYNAMIC ENGINE"
+        ],
+        velocity: "+140% SPEEDUP",
+        deploy: "GLOBAL EDGE (54 NODES)"
+      },
+      {
+        tag: "OPERATIONAL DEPLOYMENT // MISSION 02",
+        genre: "FINANCIAL HIGH FREQUENCY RUNTIME",
+        title: "QUANTUM TRADING ENGINE",
+        description: "Ultra-low latency algorithmic order routing system matching synthetic derivative products with sub-microsecond tick execution. Features zero-copy memory buffers and live WebGL depth book rendering.",
+        stack: [
+          "RUST // ACTIX-CORE",
+          "WEBSOCKET / FIX PROTOCOL",
+          "TIMESCALEDB // COMPRESSED",
+          "WEBGL CHART TELEMETRY"
+        ],
+        velocity: "1.2M ORDERS / SEC",
+        deploy: "EQUINIX NY4 COLLOCATION"
+      },
+      {
+        tag: "OPERATIONAL DEPLOYMENT // MISSION 03",
+        genre: "3D SPATIAL COMPUTING OS",
+        title: "HYPERION SPATIAL UI",
+        description: "Zero-overhead browser-based spatial viewport environment executing real-time fragment shaders, dynamic physics simulations, and volumetric workspace arrangement with zero frame drops.",
+        stack: [
+          "THREE.JS // CUSTOM SHADERS",
+          "WEBGPU HARDWARE ACCEL",
+          "GLSL // VOLUMETRIC RAYMARCH",
+          "PHYSICS ENGINE WORKERS"
+        ],
+        velocity: "120 FPS STABLE",
+        deploy: "CROSS-BROWSER CLIENT RUNTIME"
+      },
+      {
+        tag: "OPERATIONAL DEPLOYMENT // MISSION 04",
+        genre: "CRYPTOGRAPHIC IDENTITY SHIELD",
+        title: "CIPHER SHADOW VAULT",
+        description: "Zero-knowledge authentication and state verification infrastructure. Generates non-interactive succinct proofs directly within WebAssembly isolated sandboxes without revealing underlying credentials.",
+        stack: [
+          "CIRCOM & SNARKJS",
+          "WASM CLIENT ENCLAVE",
+          "GO-ETHEREUM RPC",
+          "ELLIPTIC CURVE CRYPTO"
+        ],
+        velocity: "0-KNOWLEDGE LEAK",
+        deploy: "DISTRIBUTED CONSENSUS MESH"
+      },
+      {
+        tag: "OPERATIONAL DEPLOYMENT // MISSION 05",
+        genre: "ENTERPRISE PLATFORM FRAMEWORK",
+        title: "KINETIC DESIGN SYSTEM",
+        description: "Unified continuous design-to-production compiler. Automatically normalizes semantic design tokens across iOS, Android, and Web platforms with bidirectional Git sync and regression verification.",
+        stack: [
+          "FIGMA REST API",
+          "AST TOKEN COMPILER",
+          "TYPESCRIPT COMPONENT LIB",
+          "CHROMATIC VISUAL AUDIT"
+        ],
+        velocity: "10X TOKEN SYNC",
+        deploy: "NPM & MONOREPO REGISTRY"
+      }
+    ];
+
+    // ELEMENT HOOKS
+    const titleEl = document.getElementById("mission-title");
+    const descEl = document.getElementById("mission-description");
+    const tagEl = document.getElementById("mission-number-tag");
+    const genreEl = document.getElementById("mission-genre-tag");
+    const stackEl = document.getElementById("mission-stack");
+    const cards = document.querySelectorAll(".mission-dock-card");
+    const navItems = document.querySelectorAll(".tactical-nav-item");
+
+    let currentIndex = 0;
+
+    function renderMission(index) {
+      if (!missions[index]) return;
+      const data = missions[index];
+      currentIndex = index;
+
+      // Animate update text
+      if (titleEl) titleEl.textContent = data.title;
+      if (descEl) descEl.textContent = data.description;
+      if (tagEl) tagEl.textContent = data.tag;
+      if (genreEl) genreEl.textContent = data.genre;
+
+      if (stackEl) {
+        stackEl.innerHTML = "";
+        data.stack.forEach((tech, i) => {
+          const badge = document.createElement("span");
+          badge.className = (i === 3)
+            ? "font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-low text-tertiary"
+            : "font-label-md text-label-md uppercase tracking-wider px-space-md py-1 bg-surface-container-high text-on-surface shadow-sm";
+          badge.textContent = tech;
+          stackEl.appendChild(badge);
+        });
+      }
+
+      // Update Card Visual States
+      cards.forEach((card, idx) => {
+        const bar = card.querySelector(".card-highlight-bar");
+        const num = card.querySelector(".card-number");
+        if (idx === index) {
+          card.classList.add("active");
+          card.classList.remove("opacity-80");
+          card.classList.add("scale-[1.03]");
+          if (bar) {
+            bar.className = "card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-primary-container shadow-[0_0_12px_rgba(255,82,93,1)]";
+          }
+          if (num) {
+            num.className = "card-number font-label-md text-label-md font-bold text-primary-container tracking-widest";
+          }
+        } else {
+          card.classList.remove("active", "scale-[1.03]");
+          card.classList.add("opacity-80");
+          if (bar) {
+            bar.className = "card-highlight-bar absolute inset-x-0 bottom-0 h-1 bg-transparent group-hover:bg-primary-container transition-colors";
+          }
+          if (num) {
+            num.className = "card-number font-label-md text-label-md text-outline tracking-widest group-hover:text-primary";
+          }
+        }
+      });
+    }
+
+    // Attach click listeners to cards
+    cards.forEach((card) => {
+      card.addEventListener("click", () => {
+        const idx = parseInt(card.getAttribute("data-index") || "0", 10);
+        renderMission(idx);
+      });
+    });
+
+    // Keyboard Controller Emulation (L1 / R1 / Arrow Keys)
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "]" || e.key === "d" || e.key === "D") {
+        const next = (currentIndex + 1) % missions.length;
+        renderMission(next);
+      } else if (e.key === "ArrowLeft" || e.key === "[" || e.key === "a" || e.key === "A") {
+        const prev = (currentIndex - 1 + missions.length) % missions.length;
+        renderMission(prev);
+      }
+    });
+
+    // Nav Item Highlight Transition
+    navItems.forEach((btn, index) => {
+      btn.addEventListener("click", () => {
+        navItems.forEach((b) => {
+          b.className = "tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-lowest/50 hover:bg-surface-container-high/60 text-secondary hover:text-on-surface";
+          const leftBar = b.querySelector(".absolute.left-0");
+          if (leftBar) leftBar.className = "absolute left-0 top-0 bottom-0 w-0 group-hover:w-1 bg-secondary transition-all duration-150";
+        });
+        btn.className = "tactical-nav-item group relative flex items-center justify-between w-full p-space-md text-left transition-all duration-200 bg-surface-container-high/90 shadow-lg text-on-surface";
+        const bar = btn.querySelector(".absolute.left-0");
+        if (bar) bar.className = "absolute left-0 top-0 bottom-0 w-1 bg-primary-container shadow-[0_0_12px_rgba(255,82,93,0.8)]";
+        
+        // Cycle mission on category change
+        renderMission(index % missions.length);
+      });
+    });
+  })();
+</script></main><footer class="w-full bg-surface-container-lowest/90 py-space-md"><div class="w-full px-gutter flex flex-col md:flex-row items-center justify-between gap-space-sm"><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">ARCHITECTURAL TERMINAL // BUILD 4.09.2</span><span class="font-label-sm text-label-sm text-outline uppercase">[ PROTOCOL: ACTIVE ]</span></div><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">© 2025 GIRISH KHANNA. SECURE SECTOR. ALL RIGHTS RESERVED.</span><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 bg-primary-container"></span><span class="font-label-sm text-label-sm text-primary tracking-widest">GRID_LOC: 75_20_N</span></div></div></div></footer></body></html>
